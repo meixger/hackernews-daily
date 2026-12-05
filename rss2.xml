@@ -4,9 +4,49 @@
         <title>Hacker News Daily Top 30</title>
         <link>https://github.com/meixger/hackernews-daily/issues/</link>
         <description>Hacker News Daily Top 30</description>
-        <lastBuildDate>Fri, 04 Dec 2026 05:50:31 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 05:50:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[Hacker News Daily Top 30 @2026-12-04]]></title>
+            <link>https://github.com/meixger/hackernews-daily/issues/1544</link>
+            <guid isPermaLink="false">1544</guid>
+            <pubDate>Fri, 04 Dec 2026 05:50:30 GMT</pubDate>
+            <content:encoded><![CDATA[<ol>
+<li><a href="https://www.science.org/content/blog-post/stop-it-just-stop-it"><strong>I wish we’d stop talking about how we’re going to cure cancer</strong> <code>www.science.org</code></a> - <a href="https://news.ycombinator.com/item?id=50744748">788 comments 1257 points</a></li>
+<li><a href="https://openeurollm.eu/blog/prelude-announcement"><strong>Prelude 9B open European model</strong> <code>openeurollm.eu</code></a> - <a href="https://news.ycombinator.com/item?id=50749376">211 comments 845 points</a></li>
+<li><a href="https://blog.cloudflare.com/project-quantum-leap/"><strong>Cloudflare will be fully post-quantum in 2027</strong> <code>blog.cloudflare.com</code></a> - <a href="https://news.ycombinator.com/item?id=50744609">416 comments 800 points</a></li>
+<li><a href="https://www.superlogical.com/updates/rex-available-to-everyone"><strong>Rex is now available to everyone</strong> <code>www.superlogical.com</code></a> - <a href="https://news.ycombinator.com/item?id=50749139">267 comments 771 points</a></li>
+<li><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"><strong>How far behind are open-weight models?</strong> <code>sebastianraschka.com</code></a> - <a href="https://news.ycombinator.com/item?id=50748168">482 comments 596 points</a></li>
+<li><a href="https://ai-killchain.airwars.org"><strong>A fictional, and simplified, account of an AI-enabled attack</strong> <code>ai-killchain.airwars.org</code></a> - <a href="https://news.ycombinator.com/item?id=50742477">421 comments 538 points</a></li>
+<li><a href="https://www.grilled.media/feed-a-bee/"><strong>Bayer&#39;s &#39;Feed a Bee&#39; campaign was used to fight bee protections</strong> <code>www.grilled.media</code></a> - <a href="https://news.ycombinator.com/item?id=50746447">179 comments 514 points</a></li>
+<li><a href="https://redirect.github.com/MiniMax-AI/MiniMax-M4"><strong>MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50747624">152 comments 459 points</a></li>
+<li><a href="https://nixos.org/blog/announcements/2026/nixos-2611/"><strong>NixOS 26.11</strong> <code>nixos.org</code></a> - <a href="https://news.ycombinator.com/item?id=50751083">183 comments 436 points</a></li>
+<li><a href="https://redirect.github.com/pihedy/laravel-cobol"><strong>Laravel for COBOL</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50748433">128 comments 412 points</a></li>
+<li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"><strong>Qwen4-35B-A3B</strong> <code>huggingface.co</code></a> - <a href="https://news.ycombinator.com/item?id=50755448">80 comments 409 points</a></li>
+<li><a href="https://tailscale.com/blog/pqc-key-exchange"><strong>Post-quantum key exchange in Tailscale v1.106</strong> <code>tailscale.com</code></a> - <a href="https://news.ycombinator.com/item?id=50750276">66 comments 374 points</a></li>
+<li><a href="https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236"><strong>Workers&#39; share of economic pie has slid to less than 50%</strong> <code>www.wsj.com</code></a> - <a href="https://news.ycombinator.com/item?id=50745275">376 comments 373 points</a></li>
+<li><a href="https://drawsolve.com/blog/building-with-ai"><strong>I quit big tech to build with AI</strong> <code>drawsolve.com</code></a> - <a href="https://news.ycombinator.com/item?id=50754860">192 comments 330 points</a></li>
+<li><a href="https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778"><strong>Adobe Acrobat Pro 2020 perpetual license no longer supported</strong> <code>community.adobe.com</code></a> - <a href="https://news.ycombinator.com/item?id=50747415">220 comments 309 points</a></li>
+<li><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"><strong>Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090</strong> <code>axel-labs.com</code></a> - <a href="https://news.ycombinator.com/item?id=50751970">58 comments 275 points</a></li>
+<li><a href="https://redirect.github.com/welcome-to-the-sunny-side/misa77/tree/main"><strong>Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50742379">87 comments 265 points</a></li>
+<li><a href="https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/"><strong>macOS 27.3: New &quot;Accessibility&quot; Permission Warning</strong> <code>wojciechkulik.pl</code></a> - <a href="https://news.ycombinator.com/item?id=50752861">192 comments 258 points</a></li>
+<li><a href="https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/"><strong>Redmond WA Police secretly implemented AI mass surveillance</strong> <code>eastsidewatch.com</code></a> - <a href="https://news.ycombinator.com/item?id=50752383">226 comments 239 points</a></li>
+<li><a href="https://ruxytrace.com/research/thought-transfer/"><strong>Transferring Human Thoughts into Qwen</strong> <code>ruxytrace.com</code></a> - <a href="https://news.ycombinator.com/item?id=50745210">118 comments 222 points</a></li>
+<li><a href="https://harmful.cat-v.org/software/"><strong>All software sucks (2007)</strong> <code>harmful.cat-v.org</code></a> - <a href="https://news.ycombinator.com/item?id=50745164">226 comments 195 points</a></li>
+<li><a href="https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031"><strong>Jensen Huang’s defiant approach during appearance before Senate committee</strong> <code>www.politico.com</code></a> - <a href="https://news.ycombinator.com/item?id=50753804">493 comments 163 points</a></li>
+<li><a href="https://mistral.ai/news/mistral-crash-dynamics/"><strong>Mistral Crash Dynamics, aka Crashtral</strong> <code>mistral.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50745806">12 comments 154 points</a></li>
+<li><a href="https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901"><strong>How to hard-fork to save most funds in a quantum emergency (2024)</strong> <code>ethresear.ch</code></a> - <a href="https://news.ycombinator.com/item?id=50751763">52 comments 147 points</a></li>
+<li><a href="https://redirect.github.com/giovantenne/nixorium"><strong>Show HN: Nixorium – NixOS fleet management, in daily use in my school&#39;s labs</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50746009">51 comments 135 points</a></li>
+<li><a href="https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a"><strong>1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll</strong> <code>apnews.com</code></a> - <a href="https://news.ycombinator.com/item?id=50746592">167 comments 132 points</a></li>
+<li><a href="https://bfl.ai/blog/flux-3-1"><strong>Flux 3.1 Image</strong> <code>bfl.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50750293">42 comments 129 points</a></li>
+<li><a href="https://claude.com/resources/articles/introducing-personal-finance-in-claude"><strong>Personal Finance in Claude</strong> <code>claude.com</code></a> - <a href="https://news.ycombinator.com/item?id=50754549">132 comments 124 points</a></li>
+<li><a href="https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/"><strong>Why is &quot;Will Jesus Christ return&quot; a Polymarket bet?</strong> <code>www.hughparry.com</code></a> - <a href="https://news.ycombinator.com/item?id=50745141">145 comments 120 points</a></li>
+<li><a href="https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings"><strong>Fingerprinting Chess Players by Their Move Timings</strong> <code>healeycodes.com</code></a> - <a href="https://news.ycombinator.com/item?id=50747426">35 comments 113 points</a></li>
+</ol>
+<p>05:50:29 GMT+0000 (Coordinated Universal Time)</p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Hacker News Daily Top 30 @2026-12-03]]></title>
             <link>https://github.com/meixger/hackernews-daily/issues/1543</link>
@@ -1165,46 +1205,6 @@
 <li><a href="https://www.davidralphlewis.co.uk/posts/everything-is-an-ai-scam-now/"><strong>Everything is an AI scam now</strong> <code>www.davidralphlewis.co.uk</code></a> - <a href="https://news.ycombinator.com/item?id=50371508">50 comments 134 points</a></li>
 </ol>
 <p>05:50:29 GMT+0000 (Coordinated Universal Time)</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Hacker News Daily Top 30 @2026-11-04]]></title>
-            <link>https://github.com/meixger/hackernews-daily/issues/1514</link>
-            <guid isPermaLink="false">1514</guid>
-            <pubDate>Wed, 04 Nov 2026 05:50:33 GMT</pubDate>
-            <content:encoded><![CDATA[<ol>
-<li><a href="https://redirect.github.com/postmanlabs/postman-app-support/issues/14370"><strong>Postman silently auto-installs AI plugins and attempts to share all API data</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50354960">376 comments 1141 points</a></li>
-<li><a href="https://honnibal.dev/blog/astra-read-write-misleading"><strong>The &#39;Astra can read and write weights to improve Qwen&#39; post is misleading</strong> <code>honnibal.dev</code></a> - <a href="https://news.ycombinator.com/item?id=50351111">197 comments 946 points</a></li>
-<li><a href="https://www.nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html"><strong>Google will turn off search for schools that reject AI</strong> <code>www.nytimes.com</code></a> - <a href="https://news.ycombinator.com/item?id=50353192">422 comments 588 points</a></li>
-<li><a href="https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"><strong>Qwen 3.8 27B on my laptop can interpret model weights, too</strong> <code>simonwillison.net</code></a> - <a href="https://news.ycombinator.com/item?id=50355251">171 comments 546 points</a></li>
-<li><a href="https://neufangled.com/"><strong>Stringman, an $800 open-source room scale gripper robot</strong> <code>neufangled.com</code></a> - <a href="https://news.ycombinator.com/item?id=50354358">167 comments 480 points</a></li>
-<li><a href="https://nicholas.carlini.com/writing/2026/algorithmic-improvements-chess.html"><strong>Could a modern chess engine on a Pentium have defeated Kasparov in 1996?</strong> <code>nicholas.carlini.com</code></a> - <a href="https://news.ycombinator.com/item?id=50349276">229 comments 465 points</a></li>
-<li><a href="https://arstechnica.com/tech-policy/2026/10/trump-admin-sues-utah-to-save-kalshi-from-the-states-total-ban-on-gambling/"><strong>Kalshi and its co-founders face felony charges for violating Utah gambling laws</strong> <code>arstechnica.com</code></a> - <a href="https://news.ycombinator.com/item?id=50353229">452 comments 462 points</a></li>
-<li><a href="https://news.ycombinator.com/item?id=50352757"><strong>OpenAI seems to be silently re-enabling model training on Codex chats</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=50352757">144 comments 461 points</a></li>
-<li><a href="https://webkit.org/blog/18541/introducing-adaptive-dark-mode/"><strong>Safari introduces Adaptive Dark Mode in 27.3</strong> <code>webkit.org</code></a> - <a href="https://news.ycombinator.com/item?id=50358562">206 comments 369 points</a></li>
-<li><a href="https://namespace.so/blog/mac-at-any-scale"><strong>Mac at any scale</strong> <code>namespace.so</code></a> - <a href="https://news.ycombinator.com/item?id=50352758">202 comments 349 points</a></li>
-<li><a href="https://asia.nikkei.com/business/technology/artificial-intelligence/us-tech-giants-hidden-ai-debt-swells-90-to-3.2tn-in-6-months"><strong>US tech giants&#39; hidden AI debt swells 90% to $3.2T in 6 months</strong> <code>asia.nikkei.com</code></a> - <a href="https://news.ycombinator.com/item?id=50358422">139 comments 319 points</a></li>
-<li><a href="https://arxiv.org/abs/2605.29713"><strong>The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer</strong> <code>arxiv.org</code></a> - <a href="https://news.ycombinator.com/item?id=50358582">48 comments 289 points</a></li>
-<li><a href="https://redirect.github.com/NVIDIA/auto-ontology"><strong>Nvidia – open-source auto-ontology</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50348962">131 comments 269 points</a></li>
-<li><a href="https://www.nbcnews.com/health/health-news/study-estimates-75-nfl-players-died-15-year-span-may-cte-rcna605975"><strong>Study estimates 75% of NFL players who died over 15-year span had CTE</strong> <code>www.nbcnews.com</code></a> - <a href="https://news.ycombinator.com/item?id=50353335">227 comments 258 points</a></li>
-<li><a href="https://www.interdb.jp/pg/index.html"><strong>The Internals of PostgreSQL</strong> <code>www.interdb.jp</code></a> - <a href="https://news.ycombinator.com/item?id=50358702">13 comments 200 points</a></li>
-<li><a href="https://flipper.net/pages/flipper-one"><strong>Preparing for the Flipper One Kickstarter and opening pre-orders</strong> <code>flipper.net</code></a> - <a href="https://news.ycombinator.com/item?id=50356994">85 comments 198 points</a></li>
-<li><a href="https://twitter.com/guilleflorvs/status/2117379073785696395"><strong>Revolut moves to self-hosted GLM</strong> <code>twitter.com</code></a> - <a href="https://news.ycombinator.com/item?id=50350004">158 comments 189 points</a></li>
-<li><a href="https://andreasfertig.com/blog/2026/11/cpp26-dis-failed-how-does-cpp-survive/"><strong>C++26 Disapproved</strong> <code>andreasfertig.com</code></a> - <a href="https://news.ycombinator.com/item?id=50360164">78 comments 182 points</a></li>
-<li><a href="https://shkspr.mobi/blog/2026/11/just-a-little-ai-resistance-as-a-treat/"><strong>Just a little AI resistance, as a treat</strong> <code>shkspr.mobi</code></a> - <a href="https://news.ycombinator.com/item?id=50352257">107 comments 173 points</a></li>
-<li><a href="https://news.ycombinator.com/item?id=50354336"><strong>Gitbook Breached</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=50354336">36 comments 149 points</a></li>
-<li><a href="https://helgesver.re/articles/macos-vulgar-word-flags"><strong>I dumped Apple’s word list</strong> <code>helgesver.re</code></a> - <a href="https://news.ycombinator.com/item?id=50357782">81 comments 144 points</a></li>
-<li><a href="https://cornfieldlabs.github.io/posts/ublock-stop-techcrunch-autoplay-video/post.html"><strong>uBlock Origin filter to block autoplay videos in TechCrunch</strong> <code>cornfieldlabs.github.io</code></a> - <a href="https://news.ycombinator.com/item?id=50349155">42 comments 133 points</a></li>
-<li><a href="https://wadetregaskis.com/macos-27-golden-gate-does-not-actually-support-corestorage-or-hfs-volumes/"><strong>macOS 27 does not support CoreStorage volumes</strong> <code>wadetregaskis.com</code></a> - <a href="https://news.ycombinator.com/item?id=50356944">86 comments 126 points</a></li>
-<li><a href="https://lordtoots.bearblog.dev/ai-is-destroying-my-cs-degree/"><strong>AI is destroying my CS degree</strong> <code>lordtoots.bearblog.dev</code></a> - <a href="https://news.ycombinator.com/item?id=50353300">112 comments 121 points</a></li>
-<li><a href="https://ben.stolovitz.com/posts/how-use-ai-oct-2026/"><strong>How I use AI (Oct 2026)</strong> <code>ben.stolovitz.com</code></a> - <a href="https://news.ycombinator.com/item?id=50355767">108 comments 120 points</a></li>
-<li><a href="https://dfarq.homeip.net/charles-tandy-the-mastermind-behind-radio-shack/"><strong>Charles Tandy, the mastermind behind Radio Shack</strong> <code>dfarq.homeip.net</code></a> - <a href="https://news.ycombinator.com/item?id=50351319">88 comments 113 points</a></li>
-<li><a href="https://blog.bear.app/2026/11/bear-turns-10-and-it-still-feels-like-day-one/"><strong>Bear turns 10, and it still feels like day one</strong> <code>blog.bear.app</code></a> - <a href="https://news.ycombinator.com/item?id=50353383">73 comments 108 points</a></li>
-<li><a href="https://www.quili.ai/"><strong>Quili AI</strong> <code>www.quili.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50353475">64 comments 96 points</a></li>
-<li><a href="https://jivx.com/yt"><strong>Practice speaking Japanese with real YouTube videos, graded line by line</strong> <code>jivx.com</code></a> - <a href="https://news.ycombinator.com/item?id=50352577">33 comments 92 points</a></li>
-<li><a href="https://www.reuters.com/world/binance-says-hackers-used-fake-job-interview-compromise-computer-before-63-2026-11-03/"><strong>Binance hackers used fake job interview to breach PC before $6.3B attack</strong> <code>www.reuters.com</code></a> - <a href="https://news.ycombinator.com/item?id=50353818">26 comments 89 points</a></li>
-</ol>
-<p>05:50:32 GMT+0000 (Coordinated Universal Time)</p>
 ]]></content:encoded>
         </item>
     </channel>
