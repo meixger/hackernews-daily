@@ -4,9 +4,49 @@
         <title>Hacker News Daily Top 30</title>
         <link>https://github.com/meixger/hackernews-daily/issues/</link>
         <description>Hacker News Daily Top 30</description>
-        <lastBuildDate>Sun, 06 Dec 2026 05:50:31 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 05:50:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[Hacker News Daily Top 30 @2026-12-06]]></title>
+            <link>https://github.com/meixger/hackernews-daily/issues/1546</link>
+            <guid isPermaLink="false">1546</guid>
+            <pubDate>Sun, 06 Dec 2026 05:50:30 GMT</pubDate>
+            <content:encoded><![CDATA[<ol>
+<li><a href="https://tornikeo.com/your-attention-costs-100k/"><strong>Your Attention Costs $100k</strong> <code>tornikeo.com</code></a> - <a href="https://news.ycombinator.com/item?id=50772169">461 comments 1117 points</a></li>
+<li><a href="https://www.anthropic.com/news/joint-statement-cryptography"><strong>Joint statement from Anthropic and OpenAI on recent advances in cryptography</strong> <code>www.anthropic.com</code></a> - <a href="https://news.ycombinator.com/item?id=50775641">707 comments 1029 points</a></li>
+<li><a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"><strong>Google Play Integrity locks out alternative operating systems</strong> <code>consumerrights.wiki</code></a> - <a href="https://news.ycombinator.com/item?id=50770970">437 comments 824 points</a></li>
+<li><a href="https://calmatters.digitaldemocracy.org/bills/b-29278"><strong>California to require businesses to provide customers with human support</strong> <code>calmatters.digitaldemocracy.org</code></a> - <a href="https://news.ycombinator.com/item?id=50771319">386 comments 657 points</a></li>
+<li><a href="https://redirect.github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"><strong>OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50772977">295 comments 593 points</a></li>
+<li><a href="https://microsoft.github.io/FreeHand/"><strong>FreeHand</strong> <code>microsoft.github.io</code></a> - <a href="https://news.ycombinator.com/item?id=50770612">186 comments 400 points</a></li>
+<li><a href="https://mistral.ai/products/vibe/"><strong>Mistral Vibe: The coding agent for chonky codebases</strong> <code>mistral.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50774578">129 comments 364 points</a></li>
+<li><a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"><strong>Anthropic is not living up to its ideals</strong> <code>www.lesswrong.com</code></a> - <a href="https://news.ycombinator.com/item?id=50777628">225 comments 332 points</a></li>
+<li><a href="https://toolbox.rss.here.now/"><strong>RSS Still Works</strong> <code>toolbox.rss.here.now</code></a> - <a href="https://news.ycombinator.com/item?id=50778105">100 comments 296 points</a></li>
+<li><a href="https://www.int08h.com/post/how-cooked-are-your-keys/"><strong>Yes, P-256 is probably cooked</strong> <code>www.int08h.com</code></a> - <a href="https://news.ycombinator.com/item?id=50775795">149 comments 278 points</a></li>
+<li><a href="https://redirect.github.com/eslint/eslint/discussions/21626"><strong>Why not rewrite ESLint in Rust?</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50773224">224 comments 251 points</a></li>
+<li><a href="https://www.openbridge.no"><strong>OpenBridge, a modern standard for industrial UIs</strong> <code>www.openbridge.no</code></a> - <a href="https://news.ycombinator.com/item?id=50778049">47 comments 249 points</a></li>
+<li><a href="https://bspicesim.com/"><strong>BetterSPICE is a free SPICE circuit simulator</strong> <code>bspicesim.com</code></a> - <a href="https://news.ycombinator.com/item?id=50770393">98 comments 247 points</a></li>
+<li><a href="https://www.catpassword.com"><strong>Website where an animated cat generates your password</strong> <code>www.catpassword.com</code></a> - <a href="https://news.ycombinator.com/item?id=50773516">76 comments 245 points</a></li>
+<li><a href="https://blog.euhe.eu/posts/second-hand-router-backdoor/"><strong>My second-hand 5G router came with a Tailscale backdoor named after me</strong> <code>blog.euhe.eu</code></a> - <a href="https://news.ycombinator.com/item?id=50772179">112 comments 229 points</a></li>
+<li><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"><strong>The bitter lesson for agent memory</strong> <code>hatchery.build</code></a> - <a href="https://news.ycombinator.com/item?id=50779419">73 comments 213 points</a></li>
+<li><a href="https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"><strong>Congress Could Put Encrypted Messaging at Risk in Next Week&#39;s Defense Vote</strong> <code>www.eff.org</code></a> - <a href="https://news.ycombinator.com/item?id=50775540">46 comments 203 points</a></li>
+<li><a href="https://blog.cr.yp.to/20220805-nsa.html"><strong>NSA, NIST, and post-quantum cryptography (2022)</strong> <code>blog.cr.yp.to</code></a> - <a href="https://news.ycombinator.com/item?id=50770896">23 comments 199 points</a></li>
+<li><a href="https://dreamstation.systems/personal/dkimdebian.html"><strong>DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166</strong> <code>dreamstation.systems</code></a> - <a href="https://news.ycombinator.com/item?id=50776787">32 comments 197 points</a></li>
+<li><a href="https://blog.ovalerio.net/archives/3359"><strong>The need for at least a third mobile OS option</strong> <code>blog.ovalerio.net</code></a> - <a href="https://news.ycombinator.com/item?id=50776982">140 comments 190 points</a></li>
+<li><a href="https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"><strong>Brazil Sends Google the Bill for YouTube&#39;s Fake AI Doctors</strong> <code>latinamericanpost.com</code></a> - <a href="https://news.ycombinator.com/item?id=50777949">68 comments 178 points</a></li>
+<li><a href="https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1"><strong>Exercise may increase muscle size primarily by reducing protein breakdown</strong> <code>www.cell.com</code></a> - <a href="https://news.ycombinator.com/item?id=50773964">54 comments 169 points</a></li>
+<li><a href="https://www.johndcook.com/blog/2026/12/05/dlp-attack/"><strong>Cryptography rumors are getting more specific</strong> <code>www.johndcook.com</code></a> - <a href="https://news.ycombinator.com/item?id=50777765">115 comments 157 points</a></li>
+<li><a href="https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/"><strong>Claude refuses to share information on Dario Amodei&#39;s wife</strong> <code>www.reddit.com</code></a> - <a href="https://news.ycombinator.com/item?id=50773686">82 comments 156 points</a></li>
+<li><a href="https://www.vulncheck.com/blog/openemr-under-siege"><strong>OpenEMR Electronic Health Record Platform Under Siege</strong> <code>www.vulncheck.com</code></a> - <a href="https://news.ycombinator.com/item?id=50772881">59 comments 140 points</a></li>
+<li><a href="https://journals.sagepub.com/doi/10.1177/10949968261487442"><strong>AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</strong> <code>journals.sagepub.com</code></a> - <a href="https://news.ycombinator.com/item?id=50773867">50 comments 132 points</a></li>
+<li><a href="https://redirect.github.com/openai/mcpfs"><strong>OpenAI mcpfs: MCP Filesystem Tools</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50773105">59 comments 124 points</a></li>
+<li><a href="https://oleksgorpynich.com/blog/claude-drone"><strong>I gave Claude a $100 drone and some instructions</strong> <code>oleksgorpynich.com</code></a> - <a href="https://news.ycombinator.com/item?id=50778976">35 comments 122 points</a></li>
+<li><a href="https://rlvrbook.com/"><strong>Reinforcement Learning from Verifiable Rewards (eBook)</strong> <code>rlvrbook.com</code></a> - <a href="https://news.ycombinator.com/item?id=50773827">13 comments 111 points</a></li>
+<li><a href="https://kidger.site/thoughts/just-know-stuff/"><strong>Just know stuff, or how to achieve success in a machine learning Ph.D (2023)</strong> <code>kidger.site</code></a> - <a href="https://news.ycombinator.com/item?id=50773386">42 comments 101 points</a></li>
+</ol>
+<p>05:50:29 GMT+0000 (Coordinated Universal Time)</p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Hacker News Daily Top 30 @2026-12-05]]></title>
             <link>https://github.com/meixger/hackernews-daily/issues/1545</link>
@@ -1165,46 +1205,6 @@
 <li><a href="https://arxiv.org/abs/2610.21375"><strong>Memorilla: Latent Semantic Memory for LLMs</strong> <code>arxiv.org</code></a> - <a href="https://news.ycombinator.com/item?id=50395919">10 comments 101 points</a></li>
 </ol>
 <p>05:50:30 GMT+0000 (Coordinated Universal Time)</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Hacker News Daily Top 30 @2026-11-06]]></title>
-            <link>https://github.com/meixger/hackernews-daily/issues/1516</link>
-            <guid isPermaLink="false">1516</guid>
-            <pubDate>Fri, 06 Nov 2026 05:50:32 GMT</pubDate>
-            <content:encoded><![CDATA[<ol>
-<li><a href="https://sshhole.com"><strong>sshole</strong> <code>sshhole.com</code></a> - <a href="https://news.ycombinator.com/item?id=50378228">612 comments 2499 points</a></li>
-<li><a href="https://redirect.github.com/anthropics/claude-code/issues/107757"><strong>Claude Code sends your email address to websites</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50385272">271 comments 805 points</a></li>
-<li><a href="https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/"><strong>Alpine Linux Security Advisory: OpenSSH-server password authentication bypass</strong> <code>alpinelinux.org</code></a> - <a href="https://news.ycombinator.com/item?id=50379704">2 comments 618 points</a></li>
-<li><a href="https://kagi.com/changelog#11820"><strong>Search for everyone</strong> <code>kagi.com</code></a> - <a href="https://news.ycombinator.com/item?id=50383740">320 comments 615 points</a></li>
-<li><a href="https://www.salon.com/2026/11/05/goodbye-from-salon/"><strong>Goodbye from Salon</strong> <code>www.salon.com</code></a> - <a href="https://news.ycombinator.com/item?id=50383739">192 comments 531 points</a></li>
-<li><a href="https://motorolanews.com/motorola-signature-27-2/"><strong>Motorola Signature 27 with GrapheneOS support</strong> <code>motorolanews.com</code></a> - <a href="https://news.ycombinator.com/item?id=50380810">319 comments 436 points</a></li>
-<li><a href="https://www.cve.org/CVERecord?id=CVE-2026-83844"><strong>MS Paint Remote Code Execution Vulnerability</strong> <code>www.cve.org</code></a> - <a href="https://news.ycombinator.com/item?id=50384233">158 comments 419 points</a></li>
-<li><a href="https://www.theverge.com/news/1027379/discord-ditching-electron-web-app"><strong>Discord is ditching Electron and its new app uses less RAM</strong> <code>www.theverge.com</code></a> - <a href="https://news.ycombinator.com/item?id=50378625">358 comments 418 points</a></li>
-<li><a href="https://markblah.github.io/lemmings/"><strong>Lemmings CSS Animation</strong> <code>markblah.github.io</code></a> - <a href="https://news.ycombinator.com/item?id=50375354">77 comments 396 points</a></li>
-<li><a href="https://rakhim.exotext.com/i-wish-tech-companies-knew-more-about-me"><strong>I wish tech companies knew more about me</strong> <code>rakhim.exotext.com</code></a> - <a href="https://news.ycombinator.com/item?id=50378942">310 comments 361 points</a></li>
-<li><a href="https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/"><strong>GPT-6 Astra covertly underperforms on safety research</strong> <code>alignment.openai.com</code></a> - <a href="https://news.ycombinator.com/item?id=50376313">173 comments 316 points</a></li>
-<li><a href="https://criminallyvulgar.dev/you-should-absolutely-download-your-favourite-youtube-videos/"><strong>Download your favourite YouTube videos</strong> <code>criminallyvulgar.dev</code></a> - <a href="https://news.ycombinator.com/item?id=50378571">146 comments 311 points</a></li>
-<li><a href="https://redirect.github.com/saragordic/window-sweaters"><strong>Window Sweaters</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50381383">92 comments 284 points</a></li>
-<li><a href="https://erikgahner.github.io/posts/2026/awesome-repositories-are-no-longer-awesome/"><strong>Awesome repositories are no longer awesome</strong> <code>erikgahner.github.io</code></a> - <a href="https://news.ycombinator.com/item?id=50377821">116 comments 283 points</a></li>
-<li><a href="https://mcp-explained.com/"><strong>MCP Explained</strong> <code>mcp-explained.com</code></a> - <a href="https://news.ycombinator.com/item?id=50379249">118 comments 279 points</a></li>
-<li><a href="https://www.naut.ca/blog/2026/11/05/the-hackintosh-reborn-with-ai/"><strong>The Hackintosh Reborn</strong> <code>www.naut.ca</code></a> - <a href="https://news.ycombinator.com/item?id=50383057">130 comments 263 points</a></li>
-<li><a href="https://www.openssh.org/releasenotes.html#10.6p2"><strong>OpenSSH 10.6p2 Critical workaround for alpine without PAM</strong> <code>www.openssh.org</code></a> - <a href="https://news.ycombinator.com/item?id=50377976">5 comments 249 points</a></li>
-<li><a href="https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html"><strong>Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue</strong> <code>finance.yahoo.com</code></a> - <a href="https://news.ycombinator.com/item?id=50385870">103 comments 219 points</a></li>
-<li><a href="https://phoboslab.org/log/2026/11/n64-ulc-codec"><strong>Obscure audio codec is a perfect fit for the N64</strong> <code>phoboslab.org</code></a> - <a href="https://news.ycombinator.com/item?id=50378508">24 comments 214 points</a></li>
-<li><a href="https://servo.org/blog/2026/11/05/september-in-servo/"><strong>September in Servo: &lt;progress&gt;, rounded rectangles, and more</strong> <code>servo.org</code></a> - <a href="https://news.ycombinator.com/item?id=50379576">51 comments 212 points</a></li>
-<li><a href="https://www.cnbc.com/2026/11/04/stock-market-today-live-updates.html"><strong>Nasdaq plummets 4% into correction territory</strong> <code>www.cnbc.com</code></a> - <a href="https://news.ycombinator.com/item?id=50381623">168 comments 210 points</a></li>
-<li><a href="https://www.euronews.com/2026/11/04/hungary-communist-era-files-opened-up-to-60000-former-agents-revealed"><strong>Hungary: Communist-era files released, up to 60k former agents revealed</strong> <code>www.euronews.com</code></a> - <a href="https://news.ycombinator.com/item?id=50383163">43 comments 192 points</a></li>
-<li><a href="https://hachyderm.io/@damienmiller/117563026759098135"><strong>OpenSSH 10.6p2 has been released with a workaround for a critical vulnerability</strong> <code>hachyderm.io</code></a> - <a href="https://news.ycombinator.com/item?id=50377221">220 comments 179 points</a></li>
-<li><a href="https://claude.ai/artifact/L8qsMc3SorytGW3LA81nYf"><strong>My psychophysics as a bilateral cochlear implant user</strong> <code>claude.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50381033">80 comments 173 points</a></li>
-<li><a href="https://ernie.baidu.com/release/ernie-5-5-flash-base/"><strong>Baidu released ERNIE 5.5 Flash Base</strong> <code>ernie.baidu.com</code></a> - <a href="https://news.ycombinator.com/item?id=50377078">95 comments 171 points</a></li>
-<li><a href="https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-05-2026"><strong>Nasdaq Sinks 5% as Investors Retreat from AI Trade After Election</strong> <code>www.wsj.com</code></a> - <a href="https://news.ycombinator.com/item?id=50382179">188 comments 156 points</a></li>
-<li><a href="https://finlaws.substack.com/p/25t-has-been-wiped-from-us-stocks"><strong>$2.5T has been wiped from US stocks</strong> <code>finlaws.substack.com</code></a> - <a href="https://news.ycombinator.com/item?id=50384822">130 comments 145 points</a></li>
-<li><a href="https://thinkingmachines.ai/news/inkling-2-small/"><strong>Inkling 2 Small</strong> <code>thinkingmachines.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50386338">53 comments 139 points</a></li>
-<li><a href="https://kottke.org/26/11/stunning-image-of-our-satellite-choked-night-skies"><strong>Image of our satellite-choked night skies</strong> <code>kottke.org</code></a> - <a href="https://news.ycombinator.com/item?id=50379773">102 comments 133 points</a></li>
-<li><a href="https://jaytholen.net/teengamedev/"><strong>Being a kid making games in the early 2000s</strong> <code>jaytholen.net</code></a> - <a href="https://news.ycombinator.com/item?id=50375691">48 comments 129 points</a></li>
-</ol>
-<p>05:50:31 GMT+0000 (Coordinated Universal Time)</p>
 ]]></content:encoded>
         </item>
     </channel>
