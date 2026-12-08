@@ -4,9 +4,49 @@
         <title>Hacker News Daily Top 30</title>
         <link>https://github.com/meixger/hackernews-daily/issues/</link>
         <description>Hacker News Daily Top 30</description>
-        <lastBuildDate>Mon, 07 Dec 2026 05:50:31 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 05:50:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[Hacker News Daily Top 30 @2026-12-07]]></title>
+            <link>https://github.com/meixger/hackernews-daily/issues/1547</link>
+            <guid isPermaLink="false">1547</guid>
+            <pubDate>Mon, 07 Dec 2026 05:50:30 GMT</pubDate>
+            <content:encoded><![CDATA[<ol>
+<li><a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"><strong>LLM UI smells and how to avoid them</strong> <code>gist.github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50783703">297 comments 875 points</a></li>
+<li><a href="https://hy.tencent.ai/research/hymath?langVersion=en"><strong>Making open-source models reliable research assistants for mathematicians</strong> <code>hy.tencent.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50784883">305 comments 838 points</a></li>
+<li><a href="https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"><strong>Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI</strong> <code>newrepublic.com</code></a> - <a href="https://news.ycombinator.com/item?id=50787332">332 comments 570 points</a></li>
+<li><a href="https://www.potluria.com/blog/local-models-are-good-enough-now"><strong>Local models are good enough now</strong> <code>www.potluria.com</code></a> - <a href="https://news.ycombinator.com/item?id=50783316">440 comments 557 points</a></li>
+<li><a href="https://www.dogatekin.com/blog/zurich-cryptogram/"><strong>Cracking the cryptogram in a Zürich law firm&#39;s window</strong> <code>www.dogatekin.com</code></a> - <a href="https://news.ycombinator.com/item?id=50785014">77 comments 472 points</a></li>
+<li><a href="https://redirect.github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"><strong>OpenSSH adds support for composite ML-DSA 87 / ECDSA p384</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50781297">161 comments 414 points</a></li>
+<li><a href="https://twitter.com/ns123abc/status/2128911006709457268"><strong>OpenAI&#39;s CFO reveals &quot;$3B ad run rate&quot; was annualized off one day</strong> <code>twitter.com</code></a> - <a href="https://news.ycombinator.com/item?id=50784182">194 comments 342 points</a></li>
+<li><a href="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"><strong>Intel confirms Hyper-Threading flaw in several CPUs</strong> <code>tldrdailynews.com</code></a> - <a href="https://news.ycombinator.com/item?id=50781892">149 comments 313 points</a></li>
+<li><a href="https://blog.everstrike.io/mt-gox-repayment-timeline/"><strong>Mt. Gox still hasn&#39;t finished paying creditors, 12 years on</strong> <code>blog.everstrike.io</code></a> - <a href="https://news.ycombinator.com/item?id=50784058">191 comments 290 points</a></li>
+<li><a href="https://twitter.com/game00dev/status/2129709935953076495"><strong>Claude now burns your own tokens preparing bug reports for Anthropic</strong> <code>twitter.com</code></a> - <a href="https://news.ycombinator.com/item?id=50788769">74 comments 275 points</a></li>
+<li><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"><strong>NSA weighing restrictions on AI-powered cryptography work</strong> <code>www.reuters.com</code></a> - <a href="https://news.ycombinator.com/item?id=50787397">240 comments 247 points</a></li>
+<li><a href="https://www.math.ias.edu/~bhatt/resolutions/index.html"><strong>Anonymous Lean proof of resolution of singularities</strong> <code>www.math.ias.edu</code></a> - <a href="https://news.ycombinator.com/item?id=50790089">115 comments 247 points</a></li>
+<li><a href="https://ecdlp.live/"><strong>How fast can you break an elliptic curve?</strong> <code>ecdlp.live</code></a> - <a href="https://news.ycombinator.com/item?id=50785772">73 comments 247 points</a></li>
+<li><a href="https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html"><strong>Trump Waived the Pollution Rules at a Texas Plant. It&#39;s Spewing Carcinogens</strong> <code>www.nytimes.com</code></a> - <a href="https://news.ycombinator.com/item?id=50787563">140 comments 233 points</a></li>
+<li><a href="https://chetaslua.github.io/pelican-ride/"><strong>Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single &lt;pre&gt;</strong> <code>chetaslua.github.io</code></a> - <a href="https://news.ycombinator.com/item?id=50790743">45 comments 219 points</a></li>
+<li><a href="https://00f.net/2026/12/04/minisign2/"><strong>Minisign 2 Is Here</strong> <code>00f.net</code></a> - <a href="https://news.ycombinator.com/item?id=50781605">22 comments 206 points</a></li>
+<li><a href="https://twitter.com/rohanpaul_ai/status/2128994665320079536"><strong>Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts</strong> <code>twitter.com</code></a> - <a href="https://news.ycombinator.com/item?id=50788570">61 comments 197 points</a></li>
+<li><a href="https://redirect.github.com/matu6968/open-mt7601u-fw"><strong>Open source firmware for MediaTek MT7601U USB WiFi cards</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50788025">40 comments 150 points</a></li>
+<li><a href="https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"><strong>Project Gutenberg stuck offline after vandal turns book pages into link farm</strong> <code>www.theregister.com</code></a> - <a href="https://news.ycombinator.com/item?id=50785118">45 comments 143 points</a></li>
+<li><a href="https://maddo.xxx/thoughts/arr-stands-for-fraud.html"><strong>&quot;ARR&quot; Stands for &quot;Fraud&quot;</strong> <code>maddo.xxx</code></a> - <a href="https://news.ycombinator.com/item?id=50789142">60 comments 128 points</a></li>
+<li><a href="https://issei.space/blog/kindle-paperwhite-5th-gen-2026/"><strong>Using Kindle Paperwhite first gen (5th gen) in 2026</strong> <code>issei.space</code></a> - <a href="https://news.ycombinator.com/item?id=50785178">79 comments 116 points</a></li>
+<li><a href="https://ashutoshai.com/showcase/guides/local-family-medical-companion"><strong>Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2</strong> <code>ashutoshai.com</code></a> - <a href="https://news.ycombinator.com/item?id=50787943">29 comments 113 points</a></li>
+<li><a href="https://raemond.com/enigma/"><strong>Show HN: German Enigma Machine Walkthrough</strong> <code>raemond.com</code></a> - <a href="https://news.ycombinator.com/item?id=50788058">9 comments 106 points</a></li>
+<li><a href="https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/"><strong>Data centers in space don&#39;t work</strong> <code>postquantum.com</code></a> - <a href="https://news.ycombinator.com/item?id=50789257">169 comments 104 points</a></li>
+<li><a href="https://studybolt.ai/"><strong>StudyBolt – Every AI study tool combined into one platform</strong> <code>studybolt.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50787683">0 comments 102 points</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"><strong>Mid-conversation system instructions in the Gemini API</strong> <code>blog.google</code></a> - <a href="https://news.ycombinator.com/item?id=50785466">29 comments 93 points</a></li>
+<li><a href="https://vectoral.com/blog/llm-honeypot-network"><strong>Learnings from running an LLM honeypot network</strong> <code>vectoral.com</code></a> - <a href="https://news.ycombinator.com/item?id=50787125">18 comments 91 points</a></li>
+<li><a href="https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"><strong>I spent $715 trying to claim the Pangram bounty using the LessWrong corpus</strong> <code>www.lesswrong.com</code></a> - <a href="https://news.ycombinator.com/item?id=50790598">47 comments 89 points</a></li>
+<li><a href="https://hackernoon.com/the-last-human-release-of-sqlite"><strong>The Last Human Release of SQLite</strong> <code>hackernoon.com</code></a> - <a href="https://news.ycombinator.com/item?id=50787024">9 comments 88 points</a></li>
+<li><a href="https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140"><strong>French chateau owner takes Google to court over fake reviews</strong> <code>www.connexionfrance.com</code></a> - <a href="https://news.ycombinator.com/item?id=50788870">37 comments 81 points</a></li>
+</ol>
+<p>05:50:29 GMT+0000 (Coordinated Universal Time)</p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Hacker News Daily Top 30 @2026-12-06]]></title>
             <link>https://github.com/meixger/hackernews-daily/issues/1546</link>
@@ -1163,46 +1203,6 @@
 <li><a href="https://www.retrosongbird.com/"><strong>Retro Song Bird: Plug in any Game Boy cartridge to hear the soundtrack</strong> <code>www.retrosongbird.com</code></a> - <a href="https://news.ycombinator.com/item?id=50405172">16 comments 57 points</a></li>
 <li><a href="https://acid.vegas/blog/the-port-that-does-not-exist/"><strong>Port 0: The Port That Does Not Exist</strong> <code>acid.vegas</code></a> - <a href="https://news.ycombinator.com/item?id=50403063">25 comments 55 points</a></li>
 <li><a href="https://www.atlasobscura.com/articles/the-history-of-geoworks-microsoft-windows-upstart-90s-competitor"><strong>GeoWorks, Microsoft Windows&#39; Upstart &#39;90s Competitor (2016)</strong> <code>www.atlasobscura.com</code></a> - <a href="https://news.ycombinator.com/item?id=50406502">20 comments 52 points</a></li>
-</ol>
-<p>05:50:30 GMT+0000 (Coordinated Universal Time)</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Hacker News Daily Top 30 @2026-11-07]]></title>
-            <link>https://github.com/meixger/hackernews-daily/issues/1517</link>
-            <guid isPermaLink="false">1517</guid>
-            <pubDate>Sat, 07 Nov 2026 05:50:32 GMT</pubDate>
-            <content:encoded><![CDATA[<ol>
-<li><a href="https://www.nbcnews.com/tech/tech-news/tesla-wind-cybertruck-production-years-poor-sales-markets-rcna607817"><strong>Tesla to wind down Cybertruck production</strong> <code>www.nbcnews.com</code></a> - <a href="https://news.ycombinator.com/item?id=50391456">1794 comments 932 points</a></li>
-<li><a href="https://redirect.github.com/ppmpreetham/BUI"><strong>Blender&#39;s UI and Runtime: Much Faster Than GPUI</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50389333">281 comments 689 points</a></li>
-<li><a href="https://redirect.github.com/PrivSec-dev/banking-apps-compat-report/issues/105"><strong>Dutch &#39;idealist&#39; bank ASN blocks non-Google Android, including GrapheneOS</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50390124">410 comments 628 points</a></li>
-<li><a href="https://www.reuters.com/business/world-at-work/britain-make-salary-disclosure-job-ads-mandatory-2026-11-05/"><strong>Britain to make salary disclosure in job ads mandatory</strong> <code>www.reuters.com</code></a> - <a href="https://news.ycombinator.com/item?id=50389222">437 comments 573 points</a></li>
-<li><a href="https://mitchellh.com/writing/libghostty-1-0"><strong>Libghostty 1.0</strong> <code>mitchellh.com</code></a> - <a href="https://news.ycombinator.com/item?id=50399933">70 comments 433 points</a></li>
-<li><a href="https://hightouch.com/blog/llm-judges-identity-resolution"><strong>A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost</strong> <code>hightouch.com</code></a> - <a href="https://news.ycombinator.com/item?id=50397429">91 comments 407 points</a></li>
-<li><a href="https://www.filfre.net/2026/11/deus-ex/"><strong>Deus Ex</strong> <code>www.filfre.net</code></a> - <a href="https://news.ycombinator.com/item?id=50393758">184 comments 348 points</a></li>
-<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"><strong>Gemini Omni 1.2 Flash</strong> <code>blog.google</code></a> - <a href="https://news.ycombinator.com/item?id=50392118">225 comments 311 points</a></li>
-<li><a href="https://www.wired.com/story/rip-cybertruck-you-were-unloved-unwanted-and-utterly-absurd/"><strong>RIP Cybertruck</strong> <code>www.wired.com</code></a> - <a href="https://news.ycombinator.com/item?id=50393154">4 comments 301 points</a></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout"><strong>Anthropic IPO buyers see valuation as low as $1.1T</strong> <code>www.bloomberg.com</code></a> - <a href="https://news.ycombinator.com/item?id=50394906">530 comments 265 points</a></li>
-<li><a href="https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai"><strong>AI is dramatically accelerating AI research</strong> <code>www.planned-obsolescence.org</code></a> - <a href="https://news.ycombinator.com/item?id=50397994">202 comments 252 points</a></li>
-<li><a href="https://apps.metaebene.me/en/kugelblitz"><strong>Kugelblitz – Mac-Native Google Earth Alternative</strong> <code>apps.metaebene.me</code></a> - <a href="https://news.ycombinator.com/item?id=50389370">65 comments 248 points</a></li>
-<li><a href="https://kevinboone.me/efitest_index.html"><strong>First steps in bare-metal programming using UEFI</strong> <code>kevinboone.me</code></a> - <a href="https://news.ycombinator.com/item?id=50394855">38 comments 209 points</a></li>
-<li><a href="https://pwn.ai/blog/firecracker-escape"><strong>Firecracker VM Escape: PwnEscape Part 2</strong> <code>pwn.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50397219">99 comments 205 points</a></li>
-<li><a href="https://news.ycombinator.com/item?id=50393105"><strong>Ask HN: What in the world is taking Ubuntu so long?</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=50393105">122 comments 192 points</a></li>
-<li><a href="https://www.lesswrong.com/posts/DALNiKBjMGMF8grme/arjun-panickssery-s-shortform?commentId=fJtaHHHfx45tD7BSL"><strong>I struggle to believe that AI R&amp;D is ingenious</strong> <code>www.lesswrong.com</code></a> - <a href="https://news.ycombinator.com/item?id=50388513">196 comments 188 points</a></li>
-<li><a href="https://jhr.pensoft.net/articles.php?id=9096"><strong>Living beyond the limits of survival: wood ants trapped in a gigantic pitfall (2016)</strong> <code>jhr.pensoft.net</code></a> - <a href="https://news.ycombinator.com/item?id=50390525">53 comments 168 points</a></li>
-<li><a href="https://worldstrike.fun/"><strong>Multiplayer tanks that demolish real buildings from OpenStreetMap</strong> <code>worldstrike.fun</code></a> - <a href="https://news.ycombinator.com/item?id=50389420">120 comments 167 points</a></li>
-<li><a href="https://redirect.github.com/anomalyco/rune"><strong>Rune: A native GPU-rendered Rust UI framework for macOS, Windows, Linux and web</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50394569">117 comments 159 points</a></li>
-<li><a href="https://www.pv-magazine.com/2026/11/06/sodium-ion-batteries-approach-cost-parity-with-lfp-with-70-gwh-covered-by-supply-agreements/"><strong>Sodium-ion batteries approach cost parity with LFP</strong> <code>www.pv-magazine.com</code></a> - <a href="https://news.ycombinator.com/item?id=50399657">78 comments 158 points</a></li>
-<li><a href="https://redirect.github.com/Unleash/unleash"><strong>We&#39;ve built an open-source feature flag server for 11 years</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50391145">101 comments 151 points</a></li>
-<li><a href="https://scotthelme.co.uk/we-know-15-579-websites-are-infected-how-do-we-tell-them/"><strong>We know 15k websites are infected. how do we tell them?</strong> <code>scotthelme.co.uk</code></a> - <a href="https://news.ycombinator.com/item?id=50396064">127 comments 147 points</a></li>
-<li><a href="https://devvm.dev/"><strong>Devvm.dev: One VM for every project</strong> <code>devvm.dev</code></a> - <a href="https://news.ycombinator.com/item?id=50395450">55 comments 139 points</a></li>
-<li><a href="https://www.cbc.ca/news/world/university-libraries-ai-data-scraping-bots-9.7408287"><strong>University libraries are being swarmed by AI bots, putting public access at risk</strong> <code>www.cbc.ca</code></a> - <a href="https://news.ycombinator.com/item?id=50392499">58 comments 127 points</a></li>
-<li><a href="https://www.washingtonpost.com/technology/2026/11/06/after-courting-trump-corporate-america-faces-democratic-reckoning/"><strong>Democrats launching congressional investigations into SpaceXAI, META and Apple</strong> <code>www.washingtonpost.com</code></a> - <a href="https://news.ycombinator.com/item?id=50397102">129 comments 125 points</a></li>
-<li><a href="https://www.norvig.com/chomsky.html"><strong>Chomsky and the two cultures of statistical learning (2011)</strong> <code>www.norvig.com</code></a> - <a href="https://news.ycombinator.com/item?id=50389570">94 comments 116 points</a></li>
-<li><a href="https://www.infohawk.com/news/2026-11-05-scamwich-restaurant-skimming"><strong>Restaurant Delivery Payment-Skimming Campaign</strong> <code>www.infohawk.com</code></a> - <a href="https://news.ycombinator.com/item?id=50397017">56 comments 109 points</a></li>
-<li><a href="https://arstechnica.com/tech-policy/2026/11/kalshi-court-losses-pile-up-as-judges-refuse-to-block-state-gambling-laws/"><strong>Kalshi court losses pile up as judges refuse to block state gambling laws</strong> <code>arstechnica.com</code></a> - <a href="https://news.ycombinator.com/item?id=50395905">117 comments 106 points</a></li>
-<li><a href="https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/"><strong>GitHub&#39;s new Git storage architecture</strong> <code>github.blog</code></a> - <a href="https://news.ycombinator.com/item?id=50397099">20 comments 103 points</a></li>
-<li><a href="https://arxiv.org/abs/2610.21375"><strong>Memorilla: Latent Semantic Memory for LLMs</strong> <code>arxiv.org</code></a> - <a href="https://news.ycombinator.com/item?id=50395919">10 comments 101 points</a></li>
 </ol>
 <p>05:50:30 GMT+0000 (Coordinated Universal Time)</p>
 ]]></content:encoded>
