@@ -4,9 +4,49 @@
         <title>Hacker News Daily Top 30</title>
         <link>https://github.com/meixger/hackernews-daily/issues/</link>
         <description>Hacker News Daily Top 30</description>
-        <lastBuildDate>Mon, 14 Dec 2026 05:50:37 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 05:50:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[Hacker News Daily Top 30 @2026-12-14]]></title>
+            <link>https://github.com/meixger/hackernews-daily/issues/1554</link>
+            <guid isPermaLink="false">1554</guid>
+            <pubDate>Mon, 14 Dec 2026 05:50:36 GMT</pubDate>
+            <content:encoded><![CDATA[<ol>
+<li><a href="https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"><strong>As medical bills crush Americans, healthcare CEOs take home $4.3B</strong> <code>arstechnica.com</code></a> - <a href="https://news.ycombinator.com/item?id=50875995">680 comments 477 points</a></li>
+<li><a href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"><strong>First steps on a new server</strong> <code>david.alvarezrosa.com</code></a> - <a href="https://news.ycombinator.com/item?id=50876802">214 comments 458 points</a></li>
+<li><a href="https://gravitylinux.org/blog/m4-release/"><strong>Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</strong> <code>gravitylinux.org</code></a> - <a href="https://news.ycombinator.com/item?id=50880229">202 comments 444 points</a></li>
+<li><a href="https://www.adriankrebs.ch/blog/white-christmas/"><strong>Disappearing White Christmas</strong> <code>www.adriankrebs.ch</code></a> - <a href="https://news.ycombinator.com/item?id=50874752">236 comments 423 points</a></li>
+<li><a href="https://www.sid.ai/research/llm-output-vs-human-text"><strong>AI is writing the equivalent of the public internet every 15 days</strong> <code>www.sid.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50879862">252 comments 395 points</a></li>
+<li><a href="https://iforgot.apple.com/"><strong>Apple&#39;s password reset was offline with error 503</strong> <code>iforgot.apple.com</code></a> - <a href="https://news.ycombinator.com/item?id=50875702">221 comments 376 points</a></li>
+<li><a href="https://safe-c-project.github.io/"><strong>Memory safe C and C++, checked at compile time</strong> <code>safe-c-project.github.io</code></a> - <a href="https://news.ycombinator.com/item?id=50873078">245 comments 342 points</a></li>
+<li><a href="https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"><strong>I turned my hometown into a 144 km² open world by talking to an old Echo Dot</strong> <code>quesma.com</code></a> - <a href="https://news.ycombinator.com/item?id=50876644">150 comments 332 points</a></li>
+<li><a href="https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"><strong>Young viewers are losing interest in AI-made content</strong> <code>kidscreen.com</code></a> - <a href="https://news.ycombinator.com/item?id=50883914">314 comments 286 points</a></li>
+<li><a href="https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"><strong>Engineered fabric cools skin by up to 12°C in extreme heat</strong> <code>www.kaust.edu.sa</code></a> - <a href="https://news.ycombinator.com/item?id=50875205">126 comments 283 points</a></li>
+<li><a href="https://redirect.github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"><strong>Deterministic BitTorrent Infohashes for Open-Weight Models</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50876782">43 comments 279 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50876124"><strong>Ask HN: Best podcasts of 2026?</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=50876124">354 comments 276 points</a></li>
+<li><a href="https://vurt.org/articles/leaving-canonical/"><strong>I’m leaving Canonical and planning to support open source software in Namibia</strong> <code>vurt.org</code></a> - <a href="https://news.ycombinator.com/item?id=50882876">50 comments 247 points</a></li>
+<li><a href="https://azure.status.microsoft/en-us/status"><strong>Global Azure Outage</strong> <code>azure.status.microsoft</code></a> - <a href="https://news.ycombinator.com/item?id=50880412">51 comments 226 points</a></li>
+<li><a href="https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"><strong>Google Fi adds Verizon as a second 5G network</strong> <code>blog.google</code></a> - <a href="https://news.ycombinator.com/item?id=50879762">164 comments 225 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50880426"><strong>Ask HN: What are you working on? (December 2026)</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=50880426">720 comments 221 points</a></li>
+<li><a href="https://jyn.dev/rust-needs-to-decentralize/"><strong>Rust Needs to Decentralize</strong> <code>jyn.dev</code></a> - <a href="https://news.ycombinator.com/item?id=50877748">122 comments 216 points</a></li>
+<li><a href="https://nvd.nist.gov/vuln/detail/cve-2026-146431"><strong>CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key</strong> <code>nvd.nist.gov</code></a> - <a href="https://news.ycombinator.com/item?id=50883369">72 comments 199 points</a></li>
+<li><a href="https://redirect.github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"><strong>Native macOS on OnePlus Pad 2 Pro</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50881180">61 comments 161 points</a></li>
+<li><a href="https://www.columbia.edu/~col8/lobsterarticle.pdf"><strong>Consider the Lobster (2004) [pdf]</strong> <code>www.columbia.edu</code></a> - <a href="https://news.ycombinator.com/item?id=50879699">41 comments 143 points</a></li>
+<li><a href="https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006"><strong>&#39;The era of NDAs is over&#39;: Tech companies retrench under pressure</strong> <code>www.politico.com</code></a> - <a href="https://news.ycombinator.com/item?id=50878719">54 comments 108 points</a></li>
+<li><a href="https://www.air.security/blog-posts/ai-hulud"><strong>AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading</strong> <code>www.air.security</code></a> - <a href="https://news.ycombinator.com/item?id=50879674">61 comments 96 points</a></li>
+<li><a href="https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/"><strong>Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026</strong> <code>www.padoka.org</code></a> - <a href="https://news.ycombinator.com/item?id=50880582">82 comments 91 points</a></li>
+<li><a href="https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk"><strong>Oxford Handbooks</strong> <code>global.oup.com</code></a> - <a href="https://news.ycombinator.com/item?id=50873458">54 comments 86 points</a></li>
+<li><a href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"><strong>A Language for Nobody</strong> <code>lucumr.pocoo.org</code></a> - <a href="https://news.ycombinator.com/item?id=50878383">30 comments 78 points</a></li>
+<li><a href="https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html"><strong>Tracing PostgreSQL Production Builds with eBPF and Dwarf</strong> <code>jnidzwetzki.github.io</code></a> - <a href="https://news.ycombinator.com/item?id=50874099">0 comments 61 points</a></li>
+<li><a href="https://colo.to/vtv.html"><strong>Photographic VR at 30 FPS on a 90 MHz Pentium in 1994</strong> <code>colo.to</code></a> - <a href="https://news.ycombinator.com/item?id=50883499">9 comments 57 points</a></li>
+<li><a href="https://oridomi.dmotz.net/"><strong>OriDomi – fold the DOM like paper</strong> <code>oridomi.dmotz.net</code></a> - <a href="https://news.ycombinator.com/item?id=50873021">7 comments 57 points</a></li>
+<li><a href="https://hackios.appaiproxy.com/"><strong>A list of 300+ Android phones running iOS 16.7 to iOS 27</strong> <code>hackios.appaiproxy.com</code></a> - <a href="https://news.ycombinator.com/item?id=50876712">23 comments 51 points</a></li>
+<li><a href="https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089"><strong>And now we are Rust</strong> <code>www.patreon.com</code></a> - <a href="https://news.ycombinator.com/item?id=50873950">13 comments 46 points</a></li>
+</ol>
+<p>05:50:35 GMT+0000 (Coordinated Universal Time)</p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Hacker News Daily Top 30 @2026-12-13]]></title>
             <link>https://github.com/meixger/hackernews-daily/issues/1553</link>
@@ -1165,46 +1205,6 @@
 <li><a href="https://goliath32.com/blog/ziphead.html"><strong>Creating a self booting ZIP archive</strong> <code>goliath32.com</code></a> - <a href="https://news.ycombinator.com/item?id=50498295">8 comments 61 points</a></li>
 </ol>
 <p>05:50:30 GMT+0000 (Coordinated Universal Time)</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Hacker News Daily Top 30 @2026-11-14]]></title>
-            <link>https://github.com/meixger/hackernews-daily/issues/1524</link>
-            <guid isPermaLink="false">1524</guid>
-            <pubDate>Sat, 14 Nov 2026 05:50:33 GMT</pubDate>
-            <content:encoded><![CDATA[<ol>
-<li><a href="https://www.nbcnews.com/news/us-news/faa-orders-nationwide-ground-stop-departing-flights-reasons-safety-rcna609247"><strong>FAA issues national ground stop – lifted 4.5 hours later</strong> <code>www.nbcnews.com</code></a> - <a href="https://news.ycombinator.com/item?id=50489641">1122 comments 1454 points</a></li>
-<li><a href="https://twitter.com/LibreOffice/status/2121205272479998268"><strong>LibreOffice actually works 365 days a year</strong> <code>twitter.com</code></a> - <a href="https://news.ycombinator.com/item?id=50486482">264 comments 860 points</a></li>
-<li><a href="https://status.claude.com/incidents/nn11wk485zfn"><strong>Elevated errors on claude.ai, Claude Code, and platform.claude.com</strong> <code>status.claude.com</code></a> - <a href="https://news.ycombinator.com/item?id=50481187">383 comments 488 points</a></li>
-<li><a href="https://www.science.org/doi/10.1126/science.132.3436.1291"><strong>Doomsday: Friday, 13 November, A.D. 2026 (1960)</strong> <code>www.science.org</code></a> - <a href="https://news.ycombinator.com/item?id=50482379">323 comments 468 points</a></li>
-<li><a href="https://twitter.com/MSFT365Status/status/2121079061774491735"><strong>Microsoft Outlook/365 still down after 12 hours</strong> <code>twitter.com</code></a> - <a href="https://news.ycombinator.com/item?id=50478609">308 comments 464 points</a></li>
-<li><a href="https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths"><strong>AI unlocks Gödel&#39;s notebooks, said to contain hundreds of proved theorems</strong> <code>www.theguardian.com</code></a> - <a href="https://news.ycombinator.com/item?id=50486748">96 comments 363 points</a></li>
-<li><a href="https://ice-wm.org/"><strong>IceWM</strong> <code>ice-wm.org</code></a> - <a href="https://news.ycombinator.com/item?id=50478515">217 comments 358 points</a></li>
-<li><a href="https://www.reddit.com/r/Teachers/comments/1xuup7a/technology_sucks_it_literally_takes_16_clicks_for/"><strong>It Takes 16 Clicks for a Student to Open a PowerPoint on an iPad</strong> <code>www.reddit.com</code></a> - <a href="https://news.ycombinator.com/item?id=50487522">162 comments 329 points</a></li>
-<li><a href="https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/"><strong>AI is destroying the trust between writers and readers</strong> <code>www.theatlantic.com</code></a> - <a href="https://news.ycombinator.com/item?id=50481870">201 comments 326 points</a></li>
-<li><a href="https://www.freightwaves.com/news/11-4-million-in-nvidia-hardware-vanishes-during-shipment-from-california-to-texas"><strong>$11.4M in Nvidia hardware vanishes during shipment from CA to TX</strong> <code>www.freightwaves.com</code></a> - <a href="https://news.ycombinator.com/item?id=50487864">182 comments 326 points</a></li>
-<li><a href="https://www.cnn.com/2026/11/12/business/live-news/microsoft-global-outage-intl-hnk"><strong>Global Microsoft Outage</strong> <code>www.cnn.com</code></a> - <a href="https://news.ycombinator.com/item?id=50479098">181 comments 288 points</a></li>
-<li><a href="https://garymarcus.substack.com/p/breaking-eli-lilly-ceo-becomes-latest"><strong>Eli Lilly CEO pushes back on Dario Amodei&#39;s medical claims</strong> <code>garymarcus.substack.com</code></a> - <a href="https://news.ycombinator.com/item?id=50483480">366 comments 265 points</a></li>
-<li><a href="https://orcasairband.com/"><strong>Live airband on all frequencies from KORS. Victoria, CA also ground stopped</strong> <code>orcasairband.com</code></a> - <a href="https://news.ycombinator.com/item?id=50490593">56 comments 242 points</a></li>
-<li><a href="https://haddyalchaer.com/jepa"><strong>After 600 experiments, here&#39;s what I discovered about JEPA world models</strong> <code>haddyalchaer.com</code></a> - <a href="https://news.ycombinator.com/item?id=50487185">37 comments 237 points</a></li>
-<li><a href="https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus"><strong>Nvidia Allegedly Engineered Scarcity by Funding AI Startups to Buy Its GPUs</strong> <code>www.techpowerup.com</code></a> - <a href="https://news.ycombinator.com/item?id=50493251">122 comments 229 points</a></li>
-<li><a href="https://english.nv.ua/nation/thirteen-day-drone-blitz-paralyzes-36-of-moscow-s-oil-50658616.html"><strong>Ukraine knocks out 36% of Russia&#39;s oil refining capacity in under two weeks</strong> <code>english.nv.ua</code></a> - <a href="https://news.ycombinator.com/item?id=50492456">128 comments 224 points</a></li>
-<li><a href="https://www.mtsoukalos.eu/2026/11/why-zig-over-c-for-systems-programming/"><strong>Why Zig over C for Systems Programming</strong> <code>www.mtsoukalos.eu</code></a> - <a href="https://news.ycombinator.com/item?id=50483611">208 comments 216 points</a></li>
-<li><a href="https://open.m-vave.com/fm1-workbench"><strong>FM-1 Workbench</strong> <code>open.m-vave.com</code></a> - <a href="https://news.ycombinator.com/item?id=50488325">137 comments 209 points</a></li>
-<li><a href="https://blog.jsweeting.me/big-tech-is-here-to-let-us-down"><strong>Big tech is here to let us down</strong> <code>blog.jsweeting.me</code></a> - <a href="https://news.ycombinator.com/item?id=50489083">194 comments 208 points</a></li>
-<li><a href="https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11142026&amp;advn=5"><strong>FAA lifted National Ground Stop at 0119Z</strong> <code>www.fly.faa.gov</code></a> - <a href="https://news.ycombinator.com/item?id=50492601">2 comments 206 points</a></li>
-<li><a href="https://www.youtube.com/watch?v=IRK8h67ol7Q"><strong>Jonathan Blow – If AI solved coding, why is my software still the same? [video]</strong> <code>www.youtube.com</code></a> - <a href="https://news.ycombinator.com/item?id=50484658">195 comments 199 points</a></li>
-<li><a href="https://status.claude.com/history"><strong>Claude Is Down</strong> <code>status.claude.com</code></a> - <a href="https://news.ycombinator.com/item?id=50481220">175 comments 198 points</a></li>
-<li><a href="https://twitter.com/flightradar24/status/2121347654714077605"><strong>All US airports are currently ground stopped</strong> <code>twitter.com</code></a> - <a href="https://news.ycombinator.com/item?id=50489652">35 comments 191 points</a></li>
-<li><a href="https://discourse.haskell.org/t/a-technical-vision-for-the-haskell-ecosystem/15078"><strong>A technical vision for the Haskell ecosystem</strong> <code>discourse.haskell.org</code></a> - <a href="https://news.ycombinator.com/item?id=50484235">104 comments 190 points</a></li>
-<li><a href="https://www.slopmanifesto.com/"><strong>No AI Slop: A Manifesto</strong> <code>www.slopmanifesto.com</code></a> - <a href="https://news.ycombinator.com/item?id=50488769">112 comments 189 points</a></li>
-<li><a href="https://isometricsf.com/"><strong>Show HN: Isometric SF – A pixel-art map of the SF Bay Area</strong> <code>isometricsf.com</code></a> - <a href="https://news.ycombinator.com/item?id=50487228">69 comments 181 points</a></li>
-<li><a href="https://text.npr.org/nx-s1-6029408"><strong>Why is Google cutting off Search from AI-free schools? Here are some theories</strong> <code>text.npr.org</code></a> - <a href="https://news.ycombinator.com/item?id=50484960">171 comments 178 points</a></li>
-<li><a href="https://www.joshka.net/cell-borders/"><strong>Terminal borders that don&#39;t cost a cell</strong> <code>www.joshka.net</code></a> - <a href="https://news.ycombinator.com/item?id=50491423">79 comments 168 points</a></li>
-<li><a href="https://news.ycombinator.com/item?id=50484421"><strong>U.S. October PPI Rises 6.5% YoY, Highest in Nearly Four Years</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=50484421">211 comments 166 points</a></li>
-<li><a href="https://filemanager-cdn.mziq.com/published/3972906b-e50b-4f74-ab74-4d0d32125d11/9567a559-d20a-486e-a7ae-5c6bbc030c5e"><strong>Brazil&#39;s Caixa insurer breach exposes names and tax IDs of all 7.6M customers</strong> <code>filemanager-cdn.mziq.com</code></a> - <a href="https://news.ycombinator.com/item?id=50485295">74 comments 164 points</a></li>
-</ol>
-<p>05:50:32 GMT+0000 (Coordinated Universal Time)</p>
 ]]></content:encoded>
         </item>
     </channel>
