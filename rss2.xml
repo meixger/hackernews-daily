@@ -4,9 +4,49 @@
         <title>Hacker News Daily Top 30</title>
         <link>https://github.com/meixger/hackernews-daily/issues/</link>
         <description>Hacker News Daily Top 30</description>
-        <lastBuildDate>Sat, 19 Dec 2026 05:50:33 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 05:50:38 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[Hacker News Daily Top 30 @2026-12-19]]></title>
+            <link>https://github.com/meixger/hackernews-daily/issues/1559</link>
+            <guid isPermaLink="false">1559</guid>
+            <pubDate>Sat, 19 Dec 2026 05:50:32 GMT</pubDate>
+            <content:encoded><![CDATA[<ol>
+<li><a href="https://murugappan.com/long-live-annas-archive/"><strong>Long Live Anna&#39;s Archive</strong> <code>murugappan.com</code></a> - <a href="https://news.ycombinator.com/item?id=50951237">318 comments 1188 points</a></li>
+<li><a href="https://project-elyx.github.io/ATor/"><strong>Anna&#39;s Archive Torrent Swarm Triage</strong> <code>project-elyx.github.io</code></a> - <a href="https://news.ycombinator.com/item?id=50955002">293 comments 996 points</a></li>
+<li><a href="https://meet.hn"><strong>The Hacker News community in your city</strong> <code>meet.hn</code></a> - <a href="https://news.ycombinator.com/item?id=50947153">284 comments 828 points</a></li>
+<li><a href="https://enshittification.peng.ly/"><strong>Everything Is Shit Now</strong> <code>enshittification.peng.ly</code></a> - <a href="https://news.ycombinator.com/item?id=50950460">477 comments 807 points</a></li>
+<li><a href="https://redirect.github.com/jonathanmuller/NoModem"><strong>NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50947421">178 comments 676 points</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"><strong>Gemini Helium</strong> <code>blog.google</code></a> - <a href="https://news.ycombinator.com/item?id=50953587">539 comments 652 points</a></li>
+<li><a href="https://redirect.github.com/anthropics/rattle"><strong>Anthropic&#39;s Rattle Language</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50953345">371 comments 619 points</a></li>
+<li><a href="https://hamel.dev/blog/posts/benchmarks/"><strong>Lies, damned lies, and AI benchmarks</strong> <code>hamel.dev</code></a> - <a href="https://news.ycombinator.com/item?id=50948647">182 comments 514 points</a></li>
+<li><a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"><strong>IP address retention by ISPs approved in Germany</strong> <code>www.bundestag.de</code></a> - <a href="https://news.ycombinator.com/item?id=50950000">363 comments 463 points</a></li>
+<li><a href="https://dev.meta.ai/models/muse-glimmer"><strong>Muse Glimmer 1.5</strong> <code>dev.meta.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50957517">137 comments 433 points</a></li>
+<li><a href="https://openai.com/index/introducing-gpt-live-1-2/"><strong>GPT‑Live‑1.2 with full-duplex video</strong> <code>openai.com</code></a> - <a href="https://news.ycombinator.com/item?id=50953208">192 comments 424 points</a></li>
+<li><a href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims"><strong>British tax agency was hacked and never told 8.5M people their data was stolen</strong> <code>therecord.media</code></a> - <a href="https://news.ycombinator.com/item?id=50955223">79 comments 420 points</a></li>
+<li><a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/"><strong>Three bugs in Anthropic&#39;s verified Rattle parser</strong> <code>modulovalue.com</code></a> - <a href="https://news.ycombinator.com/item?id=50958822">92 comments 392 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50950472"><strong>Ask HN: Should HN have its own /meet page?</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=50950472">143 comments 337 points</a></li>
+<li><a href="https://portwatch-vi.xyz/"><strong>GTA VI Now Playable at 30 FPS on Linux</strong> <code>portwatch-vi.xyz</code></a> - <a href="https://news.ycombinator.com/item?id=50957790">301 comments 318 points</a></li>
+<li><a href="https://chalmovsky.com/posts/contabo"><strong>Contabo got pwned. How bad is it? They&#39;d like to know too</strong> <code>chalmovsky.com</code></a> - <a href="https://news.ycombinator.com/item?id=50951711">80 comments 313 points</a></li>
+<li><a href="https://carette.xyz/posts/money_vs_justice/"><strong>The irony behind Anna&#39;s Archive shutdown</strong> <code>carette.xyz</code></a> - <a href="https://news.ycombinator.com/item?id=50950493">91 comments 292 points</a></li>
+<li><a href="https://www.cockroachlabs.com/blog/source-code-protection/"><strong>New versions of CockroachDB are going to be closed source</strong> <code>www.cockroachlabs.com</code></a> - <a href="https://news.ycombinator.com/item?id=50957123">183 comments 290 points</a></li>
+<li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"><strong>Expanding our safeguards on AI research</strong> <code>www.anthropic.com</code></a> - <a href="https://news.ycombinator.com/item?id=50960304">245 comments 281 points</a></li>
+<li><a href="https://redirect.github.com/web-casa/divemakeup"><strong>Open-source ~30 MB Go alternative to OpenAI Skydive</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50947359">122 comments 280 points</a></li>
+<li><a href="https://redirect.github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"><strong>The Future of Libjpeg-Turbo</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50951802">118 comments 274 points</a></li>
+<li><a href="https://redirect.github.com/V3sr/chonk.cpp"><strong>Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50956530">84 comments 258 points</a></li>
+<li><a href="https://redirect.github.com/emberian/swarmholler"><strong>Swarmholler: Search Anna&#39;s Archive and other book and paper catalogs offline</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50954980">18 comments 258 points</a></li>
+<li><a href="https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"><strong>Luigi Mangione sentenced to 35 years in prison</strong> <code>www.reuters.com</code></a> - <a href="https://news.ycombinator.com/item?id=50957554">529 comments 245 points</a></li>
+<li><a href="https://immich.app/blog/v4.0.0-release"><strong>Immich v4.0</strong> <code>immich.app</code></a> - <a href="https://news.ycombinator.com/item?id=50957839">92 comments 234 points</a></li>
+<li><a href="https://bongo.cat/"><strong>Bongo Cat</strong> <code>bongo.cat</code></a> - <a href="https://news.ycombinator.com/item?id=50956647">36 comments 224 points</a></li>
+<li><a href="https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"><strong>Redis confirms GitHub breach: Hijacked accounts hit signing key</strong> <code>knoxcall.com</code></a> - <a href="https://news.ycombinator.com/item?id=50957204">88 comments 223 points</a></li>
+<li><a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"><strong>Run Gemma 4 faster on desktop with new LiteRT accelerators</strong> <code>developers.googleblog.com</code></a> - <a href="https://news.ycombinator.com/item?id=50952346">40 comments 193 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50954030"><strong>Ask HN: What is the point of LICENCE in the AI age?</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=50954030">233 comments 160 points</a></li>
+<li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive"><strong>M 7.1 – East of Hokkaido, Japan</strong> <code>earthquake.usgs.gov</code></a> - <a href="https://news.ycombinator.com/item?id=50955630">32 comments 157 points</a></li>
+</ol>
+<p>05:50:31 GMT+0000 (Coordinated Universal Time)</p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Hacker News Daily Top 30 @2026-12-18]]></title>
             <link>https://github.com/meixger/hackernews-daily/issues/1558</link>
@@ -1165,46 +1205,6 @@
 <li><a href="https://spectrum.ieee.org/ai-superintelligence-debate"><strong>The AI Superintelligence Debate Has Serious Flaws</strong> <code>spectrum.ieee.org</code></a> - <a href="https://news.ycombinator.com/item?id=50559140">158 comments 102 points</a></li>
 </ol>
 <p>05:50:31 GMT+0000 (Coordinated Universal Time)</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Hacker News Daily Top 30 @2026-11-19]]></title>
-            <link>https://github.com/meixger/hackernews-daily/issues/1529</link>
-            <guid isPermaLink="false">1529</guid>
-            <pubDate>Thu, 19 Nov 2026 05:50:37 GMT</pubDate>
-            <content:encoded><![CDATA[<ol>
-<li><a href="https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities"><strong>Unauthenticated remote code execution in Nginx</strong> <code>www.wiz.io</code></a> - <a href="https://news.ycombinator.com/item?id=50547374">543 comments 1253 points</a></li>
-<li><a href="https://nicolasbouliane.com/blog/death-by-ai"><strong>AI is killing All About Berlin</strong> <code>nicolasbouliane.com</code></a> - <a href="https://news.ycombinator.com/item?id=50542705">689 comments 771 points</a></li>
-<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"><strong>Gemini 4 Neon</strong> <code>blog.google</code></a> - <a href="https://news.ycombinator.com/item?id=50552424">557 comments 646 points</a></li>
-<li><a href="https://techstackups.com/articles/quad9-leaves-france-dns-blocking/"><strong>DNS resolvers are the wrong place to fight piracy</strong> <code>techstackups.com</code></a> - <a href="https://news.ycombinator.com/item?id=50545958">247 comments 640 points</a></li>
-<li><a href="https://www.inside-db.com/"><strong>Inside Deutsche Bank</strong> <code>www.inside-db.com</code></a> - <a href="https://news.ycombinator.com/item?id=50547620">203 comments 611 points</a></li>
-<li><a href="https://reddit.com/r/recruitinghell/comments/1xyr6ml/interviewed_at_a_yc_startup_spent_30_hours/"><strong>Interviewed at a YC startup, found out they used my LinkedIn without permission</strong> <code>reddit.com</code></a> - <a href="https://news.ycombinator.com/item?id=50542135">127 comments 495 points</a></li>
-<li><a href="https://microsoft.ai/news/microsoft-ignite-2026/"><strong>Seven new models at scalable price-performance</strong> <code>microsoft.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50548021">332 comments 493 points</a></li>
-<li><a href="https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/"><strong>AI agents ask better questions than KPMG accountants in audit trial</strong> <code>europeanbusinessmagazine.com</code></a> - <a href="https://news.ycombinator.com/item?id=50547777">187 comments 430 points</a></li>
-<li><a href="https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/"><strong>We need smart people who give a shit</strong> <code>violetpixel.com</code></a> - <a href="https://news.ycombinator.com/item?id=50554045">198 comments 379 points</a></li>
-<li><a href="https://www.yahoo.com/news/world/articles/russia-reportedly-planned-mass-casualty-090500574.html"><strong>Russia reportedly planned mass-casualty attack in Poland to be blamed on Ukraine</strong> <code>www.yahoo.com</code></a> - <a href="https://news.ycombinator.com/item?id=50547344">168 comments 358 points</a></li>
-<li><a href="https://energy-based-reasoners.github.io/"><strong>Energy-Based Reasoners: 385x more efficient inference</strong> <code>energy-based-reasoners.github.io</code></a> - <a href="https://news.ycombinator.com/item?id=50543989">55 comments 306 points</a></li>
-<li><a href="https://social.anoxinon.de/@codebergstatus/117636437840688845"><strong>Codeberg.org Not Reachable</strong> <code>social.anoxinon.de</code></a> - <a href="https://news.ycombinator.com/item?id=50544261">301 comments 299 points</a></li>
-<li><a href="https://www.cam.ac.uk/news/cambridge-dictionary-reveals-word-of-the-year-2026"><strong>The Cambridge Dictionary has named ‘human’ as the Word of the Year 2026</strong> <code>www.cam.ac.uk</code></a> - <a href="https://news.ycombinator.com/item?id=50546914">177 comments 256 points</a></li>
-<li><a href="https://underwood.network/http/scots.html"><strong>Scottish HTTP Codes</strong> <code>underwood.network</code></a> - <a href="https://news.ycombinator.com/item?id=50550062">55 comments 243 points</a></li>
-<li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"><strong>Genie 4 is now available</strong> <code>blog.google</code></a> - <a href="https://news.ycombinator.com/item?id=50550415">150 comments 218 points</a></li>
-<li><a href="https://www.sciencedaily.com/releases/2026/11/261110042543.htm"><strong>Energy drinks linked to 11 times more reports of cardiac arrest</strong> <code>www.sciencedaily.com</code></a> - <a href="https://news.ycombinator.com/item?id=50546465">202 comments 210 points</a></li>
-<li><a href="https://exitpath-ruddy.vercel.app/"><strong>Show HN: ExitPath – Open-source ways out of Slack, Notion and Microsoft 365</strong> <code>exitpath-ruddy.vercel.app</code></a> - <a href="https://news.ycombinator.com/item?id=50547980">56 comments 192 points</a></li>
-<li><a href="https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/"><strong>Gemini 4 Neon looks like an Opus 5.5 competitor</strong> <code>micjm.com</code></a> - <a href="https://news.ycombinator.com/item?id=50554374">67 comments 188 points</a></li>
-<li><a href="https://www.cve.org/CVERecord?id=CVE-2026-99312"><strong>KVM: x86: Unconditionally reset MMU context when emulating INIT (CVE-2026-99312)</strong> <code>www.cve.org</code></a> - <a href="https://news.ycombinator.com/item?id=50548004">120 comments 183 points</a></li>
-<li><a href="https://openai.com/index/advancing-chip-design-with-our-models/"><strong>Advancing chip design with OpenAI models</strong> <code>openai.com</code></a> - <a href="https://news.ycombinator.com/item?id=50549493">117 comments 183 points</a></li>
-<li><a href="https://rshekhar.com/voyager/"><strong>Show HN: Take Voyager 1 apart, down to a single memory chip</strong> <code>rshekhar.com</code></a> - <a href="https://news.ycombinator.com/item?id=50548161">45 comments 178 points</a></li>
-<li><a href="https://www.radixark.com/blog/daisyrose-27b"><strong>DaisyRose-27B</strong> <code>www.radixark.com</code></a> - <a href="https://news.ycombinator.com/item?id=50551046">54 comments 173 points</a></li>
-<li><a href="https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/"><strong>Multiple vulnerabilities in Regexp and String case conversion</strong> <code>www.ruby-lang.org</code></a> - <a href="https://news.ycombinator.com/item?id=50554038">50 comments 169 points</a></li>
-<li><a href="https://pikuma.com/blog/history-of-x86-4004-to-486"><strong>The x86 CPU: From 4004 to 486</strong> <code>pikuma.com</code></a> - <a href="https://news.ycombinator.com/item?id=50546967">50 comments 161 points</a></li>
-<li><a href="https://sam.gov/workspace/contract/opp/8948e8601e964c6aba9c801eee16b1be/view"><strong>F-22 Next-Generation micro–Data Transfer Cartridge (mDTC)</strong> <code>sam.gov</code></a> - <a href="https://news.ycombinator.com/item?id=50547583">104 comments 152 points</a></li>
-<li><a href="https://lateblt.livejournal.com/526188.html"><strong>Software companies are trying to kill home computing?</strong> <code>lateblt.livejournal.com</code></a> - <a href="https://news.ycombinator.com/item?id=50554010">96 comments 144 points</a></li>
-<li><a href="https://www.anthropic.com/news/anthropic-prices-initial-public-offering"><strong>Anthropic prices initial public offering</strong> <code>www.anthropic.com</code></a> - <a href="https://news.ycombinator.com/item?id=50553843">119 comments 139 points</a></li>
-<li><a href="https://typefighter2.com/"><strong>Show HN: Type Fighter 2</strong> <code>typefighter2.com</code></a> - <a href="https://news.ycombinator.com/item?id=50544821">57 comments 132 points</a></li>
-<li><a href="https://www.businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO"><strong>&quot;Anthropic Is Not a Safe AI Company&quot; – Coalition Challenges Anthropic Safety</strong> <code>www.businesswire.com</code></a> - <a href="https://news.ycombinator.com/item?id=50548485">77 comments 130 points</a></li>
-<li><a href="https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering"><strong>LLM assisted reverse engineering</strong> <code>www.slowchronicle.com</code></a> - <a href="https://news.ycombinator.com/item?id=50553225">37 comments 127 points</a></li>
-</ol>
-<p>05:50:36 GMT+0000 (Coordinated Universal Time)</p>
 ]]></content:encoded>
         </item>
     </channel>
