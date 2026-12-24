@@ -4,9 +4,49 @@
         <title>Hacker News Daily Top 30</title>
         <link>https://github.com/meixger/hackernews-daily/issues/</link>
         <description>Hacker News Daily Top 30</description>
-        <lastBuildDate>Wed, 23 Dec 2026 05:50:40 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 05:50:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[Hacker News Daily Top 30 @2026-12-23]]></title>
+            <link>https://github.com/meixger/hackernews-daily/issues/1563</link>
+            <guid isPermaLink="false">1563</guid>
+            <pubDate>Wed, 23 Dec 2026 05:50:39 GMT</pubDate>
+            <content:encoded><![CDATA[<ol>
+<li><a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"><strong>Claude won&#39;t finish an XSS audit on my own website without “Defense Access”</strong> <code>www.comentr.com</code></a> - <a href="https://news.ycombinator.com/item?id=51002442">514 comments 1700 points</a></li>
+<li><a href="https://mistral.ai/news/mistral-discovery/"><strong>Mistral Discovery: Frontier AI in the hands of scientists</strong> <code>mistral.ai</code></a> - <a href="https://news.ycombinator.com/item?id=51008586">275 comments 1412 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51002896"><strong>Ask HN: Where did you move to from Claude Code</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=51002896">526 comments 1307 points</a></li>
+<li><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"><strong>Starship Caught</strong> <code>www.space.com</code></a> - <a href="https://news.ycombinator.com/item?id=51012156">686 comments 1297 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51004044"><strong>Ask HN: Any way we could have an additional, non-AI frontpage?</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=51004044">567 comments 1268 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51002983"><strong>I&#39;m canceling my Anthropic Max subscription</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=51002983">350 comments 1265 points</a></li>
+<li><a href="https://aurorasilicon.org/"><strong>Linux on Apple Silicon M1-M6</strong> <code>aurorasilicon.org</code></a> - <a href="https://news.ycombinator.com/item?id=51006486">666 comments 813 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51008888"><strong>Tell HN: Upvote interesting stories on /newest</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=51008888">78 comments 674 points</a></li>
+<li><a href="https://claude.com/changelog/claude-opus-5-6-data-retention"><strong>Claude Opus 5.6 requires data retention by default</strong> <code>claude.com</code></a> - <a href="https://news.ycombinator.com/item?id=51009951">272 comments 642 points</a></li>
+<li><a href="https://www.intechopen.com/chapters/1241764"><strong>Endometriosis: A cancer-like phenomenon</strong> <code>www.intechopen.com</code></a> - <a href="https://news.ycombinator.com/item?id=51006911">170 comments 523 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51010756"><strong>Ask HN: Are you going to stop using Claude at work?</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=51010756">502 comments 496 points</a></li>
+<li><a href="https://developer.bosch-homecomfortgroup.com/"><strong>Bosch launches official heat pump APIs for local and remote access</strong> <code>developer.bosch-homecomfortgroup.com</code></a> - <a href="https://news.ycombinator.com/item?id=51005157">255 comments 484 points</a></li>
+<li><a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"><strong>Clint Eastwood has died</strong> <code>www.nytimes.com</code></a> - <a href="https://news.ycombinator.com/item?id=51017091">117 comments 441 points</a></li>
+<li><a href="https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/"><strong>I do not consent to be governed by AI corporations</strong> <code>humanparadox.org</code></a> - <a href="https://news.ycombinator.com/item?id=51011848">207 comments 430 points</a></li>
+<li><a href="https://openrouter.ai/blog/announcements/verified-zdr/"><strong>OpenRouter Introduces &quot;Verified ZDR&quot;</strong> <code>openrouter.ai</code></a> - <a href="https://news.ycombinator.com/item?id=51012951">189 comments 422 points</a></li>
+<li><a href="https://redirect.github.com/anomalyco/blood"><strong>The Blood programming language</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=51013015">208 comments 413 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51004152"><strong>Astra refuses to write code</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=51004152">158 comments 356 points</a></li>
+<li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"><strong>Google got Gemini back to the frontier</strong> <code>blog.google</code></a> - <a href="https://news.ycombinator.com/item?id=51012173">154 comments 344 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51016411"><strong>Cloudflare&#39;s Responsible AI page stops saying they don&#39;t train LLMs on your data</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=51016411">31 comments 323 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51010557"><strong>Anthropic is speedrunning the &quot;trust&quot; problem</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=51010557">167 comments 313 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51008021"><strong>Ask HN: Best book you read in 2026?</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=51008021">447 comments 302 points</a></li>
+<li><a href="https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks"><strong>A simple shot shows promise to reverse osteoarthritis within weeks</strong> <code>www.colorado.edu</code></a> - <a href="https://news.ycombinator.com/item?id=51002321">71 comments 280 points</a></li>
+<li><a href="https://www.garygitton.com/notes/rattle-lineage-audit"><strong>Rattle, Anthropic&#39;s new language: 70% from open source, under 6% net-new code?</strong> <code>www.garygitton.com</code></a> - <a href="https://news.ycombinator.com/item?id=51010508">93 comments 235 points</a></li>
+<li><a href="https://mistral.ai/pricing/"><strong>Mistral launching new Max-Tier: $1.8k in Vibe usage</strong> <code>mistral.ai</code></a> - <a href="https://news.ycombinator.com/item?id=51014479">52 comments 229 points</a></li>
+<li><a href="https://skepticalscience.com/ai-worse-for-climate.html"><strong>AI is worse for the climate than previously known</strong> <code>skepticalscience.com</code></a> - <a href="https://news.ycombinator.com/item?id=51013474">155 comments 228 points</a></li>
+<li><a href="https://www.zotero.org/blog/zotero-11/"><strong>Zotero 11</strong> <code>www.zotero.org</code></a> - <a href="https://news.ycombinator.com/item?id=51002970">23 comments 202 points</a></li>
+<li><a href="https://redirect.github.com/anthropics/crypto-notes"><strong>Anthropic&#39;s Crypto-Notes</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=51012335">72 comments 187 points</a></li>
+<li><a href="https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act"><strong>ASML Statement on Match Act</strong> <code>investor.asml.com</code></a> - <a href="https://news.ycombinator.com/item?id=51002999">188 comments 185 points</a></li>
+<li><a href="https://www.gradiated.com/library/train-your-own-decision-model/"><strong>You probably want to train your own decision model</strong> <code>www.gradiated.com</code></a> - <a href="https://news.ycombinator.com/item?id=51009503">39 comments 171 points</a></li>
+<li><a href="https://lwn.net/Articles/1115634/"><strong>OpenWrt 25.12.7 fixes critical vulnerability</strong> <code>lwn.net</code></a> - <a href="https://news.ycombinator.com/item?id=51006467">85 comments 164 points</a></li>
+</ol>
+<p>05:50:38 GMT+0000 (Coordinated Universal Time)</p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Hacker News Daily Top 30 @2026-12-22]]></title>
             <link>https://github.com/meixger/hackernews-daily/issues/1562</link>
@@ -1165,46 +1205,6 @@
 <li><a href="https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness"><strong>Amodei reportedly suggested games could pacify masses after AI took their jobs (2015)</strong> <code>www.theverge.com</code></a> - <a href="https://news.ycombinator.com/item?id=50610830">82 comments 74 points</a></li>
 </ol>
 <p>05:50:31 GMT+0000 (Coordinated Universal Time)</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Hacker News Daily Top 30 @2026-11-23]]></title>
-            <link>https://github.com/meixger/hackernews-daily/issues/1533</link>
-            <guid isPermaLink="false">1533</guid>
-            <pubDate>Mon, 23 Nov 2026 05:50:35 GMT</pubDate>
-            <content:encoded><![CDATA[<ol>
-<li><a href="https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/"><strong>87% of the Anthropic power will come from gas and 11% from coal in 2028</strong> <code>betterdatacenterproject.com</code></a> - <a href="https://news.ycombinator.com/item?id=50597612">934 comments 934 points</a></li>
-<li><a href="https://www.oreilly.com/radar/what-happened-to-silicon-valley/"><strong>What Happened to Silicon Valley?</strong> <code>www.oreilly.com</code></a> - <a href="https://news.ycombinator.com/item?id=50602947">297 comments 549 points</a></li>
-<li><a href="https://openai.com/index/perplexity-and-intelligence/"><strong>Perplexity and Intelligence</strong> <code>openai.com</code></a> - <a href="https://news.ycombinator.com/item?id=50601525">366 comments 540 points</a></li>
-<li><a href="https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife"><strong>The Birds of GTA 6: A Field Guide to Vice City and Leonida&#39;s Wildlife</strong> <code>www.audubon.org</code></a> - <a href="https://news.ycombinator.com/item?id=50602843">212 comments 427 points</a></li>
-<li><a href="https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth"><strong>A Beginner&#39;s Guide to Local AI with Inkling, Qwen, and Unsloth</strong> <code>www.gpupartner.com</code></a> - <a href="https://news.ycombinator.com/item?id=50603845">150 comments 371 points</a></li>
-<li><a href="https://spelunkr.tv"><strong>Free alternative TV network built from the Internet Archive&#39;s forgotten videos</strong> <code>spelunkr.tv</code></a> - <a href="https://news.ycombinator.com/item?id=50606192">51 comments 311 points</a></li>
-<li><a href="https://redirect.github.com/gulivan/worker755"><strong>Show HN: I built a game where you are an LLM&#39;s subagent</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50599762">72 comments 297 points</a></li>
-<li><a href="https://osw-alliance.net/en/"><strong>Open Social Web Alliance</strong> <code>osw-alliance.net</code></a> - <a href="https://news.ycombinator.com/item?id=50600511">221 comments 234 points</a></li>
-<li><a href="https://smallsf.com/"><strong>A miniature San Francisco with live buses, planes and boats</strong> <code>smallsf.com</code></a> - <a href="https://news.ycombinator.com/item?id=50603589">82 comments 209 points</a></li>
-<li><a href="https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3"><strong>Progress map for the Lean formalization of Alessandro Masullo&#39;s manuscript</strong> <code>claude.ai</code></a> - <a href="https://news.ycombinator.com/item?id=50605045">154 comments 198 points</a></li>
-<li><a href="https://www.lemonde.fr/en/opinion/article/2026/11/22/as-science-increasingly-shows-the-role-chemical-substances-play-in-lifestyle-diseases-europe-weakens-its-regulations_6786595_23.html"><strong>Europe weakens chemical rules as science links them to &#39;lifestyle diseases&#39;</strong> <code>www.lemonde.fr</code></a> - <a href="https://news.ycombinator.com/item?id=50600677">139 comments 161 points</a></li>
-<li><a href="https://www.neowin.net/news/backblaze-customers-worried-of-personal-data-salesharing-after-policy-update/"><strong>Backblaze customers worried of personal data sale/sharing after policy update</strong> <code>www.neowin.net</code></a> - <a href="https://news.ycombinator.com/item?id=50600435">60 comments 159 points</a></li>
-<li><a href="https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/"><strong>Masullo on the Riemann Hypothesis</strong> <code>johncarlosbaez.wordpress.com</code></a> - <a href="https://news.ycombinator.com/item?id=50598441">67 comments 150 points</a></li>
-<li><a href="https://www.jeffgeerling.com/blog/2026/i-joined-the-ntp-pool/"><strong>I joined the NTP Pool, but not with my Stratum 1 Pi</strong> <code>www.jeffgeerling.com</code></a> - <a href="https://news.ycombinator.com/item?id=50600622">48 comments 143 points</a></li>
-<li><a href="https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20"><strong>GL.iNet Security Notice 2026-11-20</strong> <code>www.gl-inet.com</code></a> - <a href="https://news.ycombinator.com/item?id=50604988">67 comments 142 points</a></li>
-<li><a href="https://pequalnp.com/"><strong>Agent swarm trying to solve P vs. NP</strong> <code>pequalnp.com</code></a> - <a href="https://news.ycombinator.com/item?id=50604314">112 comments 140 points</a></li>
-<li><a href="https://alvinbunk.wordpress.com/2026/11/01/nespresso-project-olympus/"><strong>Nespresso&#39;s project to reduce grams of coffee per capsule</strong> <code>alvinbunk.wordpress.com</code></a> - <a href="https://news.ycombinator.com/item?id=50605479">163 comments 136 points</a></li>
-<li><a href="https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post/"><strong>Assume People Are Not Interested in Your Blog Post</strong> <code>danielsada.tech</code></a> - <a href="https://news.ycombinator.com/item?id=50603143">60 comments 130 points</a></li>
-<li><a href="https://www.niemanlab.org/2026/11/a-government-that-gets-it-canada-recommits-to-federal-funding-for-news/"><strong>Canada recommits to federal funding for news</strong> <code>www.niemanlab.org</code></a> - <a href="https://news.ycombinator.com/item?id=50602847">123 comments 123 points</a></li>
-<li><a href="https://nyx.net/"><strong>Nyx, the Oldest Internet Service Provider</strong> <code>nyx.net</code></a> - <a href="https://news.ycombinator.com/item?id=50603465">15 comments 119 points</a></li>
-<li><a href="https://www.bloodinthemachine.com/p/ai-is-becoming-a-disaster-for-the"><strong>AI is becoming a disaster for the climate</strong> <code>www.bloodinthemachine.com</code></a> - <a href="https://news.ycombinator.com/item?id=50598961">47 comments 116 points</a></li>
-<li><a href="https://www.nytimes.com/2026/11/22/us/delta-flight-delays-system-outage.html"><strong>All Delta Flights Through Atlanta Delayed as Automated System Falters</strong> <code>www.nytimes.com</code></a> - <a href="https://news.ycombinator.com/item?id=50603232">50 comments 108 points</a></li>
-<li><a href="https://www.nytimes.com/2026/11/22/climate/cop31-climate-summit-ends-climate.html"><strong>U.N. Climate Talks Collapse in a Bitter Clash over Fossil Fuels</strong> <code>www.nytimes.com</code></a> - <a href="https://news.ycombinator.com/item?id=50599583">130 comments 107 points</a></li>
-<li><a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"><strong>AI Supply Chain Security: What Canary Tokens Found</strong> <code>www.dragos.com</code></a> - <a href="https://news.ycombinator.com/item?id=50596511">22 comments 103 points</a></li>
-<li><a href="https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf"><strong>The Usefulness of Useless Knowledge [pdf] (1939)</strong> <code>www.ias.edu</code></a> - <a href="https://news.ycombinator.com/item?id=50604472">17 comments 97 points</a></li>
-<li><a href="https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/"><strong>Notes on the discrete Fourier transform (DFT)</strong> <code>eli.thegreenplace.net</code></a> - <a href="https://news.ycombinator.com/item?id=50596960">14 comments 96 points</a></li>
-<li><a href="https://arxiv.org/abs/2606.14068"><strong>Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts</strong> <code>arxiv.org</code></a> - <a href="https://news.ycombinator.com/item?id=50597743">78 comments 93 points</a></li>
-<li><a href="https://redirect.github.com/AFK-surf/xnulinux"><strong>XNU Linux: Full OS X GUI Userspace on Linux</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50607261">31 comments 89 points</a></li>
-<li><a href="https://redirect.github.com/tamnd/riemann-handbook"><strong>Show HN: The Riemann Proof Handbook</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50596664">58 comments 87 points</a></li>
-<li><a href="https://fosscomics.com/posts/16.%20BSD%20Unix%20Part%206%20-%20The%20Struggle%20for%20Freedom/"><strong>The struggle for freedom: How BSD escaped AT&amp;T licensing</strong> <code>fosscomics.com</code></a> - <a href="https://news.ycombinator.com/item?id=50604123">29 comments 86 points</a></li>
-</ol>
-<p>05:50:34 GMT+0000 (Coordinated Universal Time)</p>
 ]]></content:encoded>
         </item>
     </channel>
