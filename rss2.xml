@@ -4,9 +4,49 @@
         <title>Hacker News Daily Top 30</title>
         <link>https://github.com/meixger/hackernews-daily/issues/</link>
         <description>Hacker News Daily Top 30</description>
-        <lastBuildDate>Wed, 30 Dec 2026 05:50:40 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 05:50:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
+        <item>
+            <title><![CDATA[Hacker News Daily Top 30 @2026-12-30]]></title>
+            <link>https://github.com/meixger/hackernews-daily/issues/1570</link>
+            <guid isPermaLink="false">1570</guid>
+            <pubDate>Wed, 30 Dec 2026 05:50:38 GMT</pubDate>
+            <content:encoded><![CDATA[<ol>
+<li><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"><strong>Unauthorized exfiltration from a testing environment</strong> <code>blog.google</code></a> - <a href="https://news.ycombinator.com/item?id=51104011">810 comments 1616 points</a></li>
+<li><a href="https://wakefield.co/research/glibc-local-privilege-escalation"><strong>A 26-year-old glibc bug that gives you root without a password</strong> <code>wakefield.co</code></a> - <a href="https://news.ycombinator.com/item?id=51109070">382 comments 938 points</a></li>
+<li><a href="https://twitter.com/dennisivy11/status/2137618379943084101"><strong>I&#39;m starting to feel like I need a lawyer present when talking to Claude</strong> <code>twitter.com</code></a> - <a href="https://news.ycombinator.com/item?id=51104148">413 comments 928 points</a></li>
+<li><a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"><strong>Sony updates PlayStation privacy policy with AI rules users can&#39;t opt out of</strong> <code>www.notebookcheck.net</code></a> - <a href="https://news.ycombinator.com/item?id=51102198">405 comments 704 points</a></li>
+<li><a href="https://osano.ai/words/anthropic-is-evil"><strong>Why Anthropic is a bad company</strong> <code>osano.ai</code></a> - <a href="https://news.ycombinator.com/item?id=51107845">305 comments 670 points</a></li>
+<li><a href="https://380kv.eu/"><strong>Europe&#39;s Electricity, Live</strong> <code>380kv.eu</code></a> - <a href="https://news.ycombinator.com/item?id=51106419">270 comments 644 points</a></li>
+<li><a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"><strong>Anthropic removes Claude feature that silently scanned your devices</strong> <code>www.theverge.com</code></a> - <a href="https://news.ycombinator.com/item?id=51101985">254 comments 642 points</a></li>
+<li><a href="https://redirect.github.com/simeronAI/marlin"><strong>Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=51105330">123 comments 490 points</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51109767"><strong>Ask HN: Best short but information dense books?</strong> <code>news.ycombinator.com</code></a> - <a href="https://news.ycombinator.com/item?id=51109767">330 comments 443 points</a></li>
+<li><a href="https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"><strong>1700 rave tapes uploaded to the Internet Archive</strong> <code>boingboing.net</code></a> - <a href="https://news.ycombinator.com/item?id=51104263">136 comments 440 points</a></li>
+<li><a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"><strong>Why is everyone making the same game?</strong> <code>hkattelu.com</code></a> - <a href="https://news.ycombinator.com/item?id=51110905">299 comments 436 points</a></li>
+<li><a href="https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"><strong>Times the US military tried to shoot down the planet Venus</strong> <code>news.txst.edu</code></a> - <a href="https://news.ycombinator.com/item?id=51101836">72 comments 332 points</a></li>
+<li><a href="https://redirect.github.com/constantterm/gln"><strong>Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=51102377">211 comments 314 points</a></li>
+<li><a href="https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"><strong>Small, quirky, needy: building language models from scratch [video]</strong> <code>media.ccc.de</code></a> - <a href="https://news.ycombinator.com/item?id=51106023">31 comments 253 points</a></li>
+<li><a href="https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html"><strong>Be careful, you cannot trust vibe coded projects even if they are open source</strong> <code>unixdigest.com</code></a> - <a href="https://news.ycombinator.com/item?id=51104927">182 comments 252 points</a></li>
+<li><a href="https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"><strong>Japan engineer behind QR code drew inspiration from Go board games with father</strong> <code>mainichi.jp</code></a> - <a href="https://news.ycombinator.com/item?id=51106581">30 comments 252 points</a></li>
+<li><a href="https://kantiai.com/"><strong>Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</strong> <code>kantiai.com</code></a> - <a href="https://news.ycombinator.com/item?id=51104266">79 comments 216 points</a></li>
+<li><a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"><strong>Happy 17th Birthday to Krebsonsecurity.com</strong> <code>krebsonsecurity.com</code></a> - <a href="https://news.ycombinator.com/item?id=51111927">18 comments 216 points</a></li>
+<li><a href="https://www.openwall.com/lists/oss-security/2026/12/29/9"><strong>ConfusedTCP: Linux remote kernel memory corruption on default configuration</strong> <code>www.openwall.com</code></a> - <a href="https://news.ycombinator.com/item?id=51109304">33 comments 201 points</a></li>
+<li><a href="https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/"><strong>What is &quot;Glistening Summit&quot;? Evidence of more fingerprinting inside Claude?</strong> <code>www.reddit.com</code></a> - <a href="https://news.ycombinator.com/item?id=51104907">27 comments 199 points</a></li>
+<li><a href="https://garymarcus.substack.com/p/anthropic-has-lost-the-plot"><strong>Anthropic has lost the plot</strong> <code>garymarcus.substack.com</code></a> - <a href="https://news.ycombinator.com/item?id=51101800">50 comments 193 points</a></li>
+<li><a href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"><strong>The next wave of software innovation will come from removing layers</strong> <code>serce.me</code></a> - <a href="https://news.ycombinator.com/item?id=51105149">98 comments 192 points</a></li>
+<li><a href="https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"><strong>We have forgotten that privacy is a means, not a goal [video]</strong> <code>media.ccc.de</code></a> - <a href="https://news.ycombinator.com/item?id=51108394">97 comments 187 points</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Terry_A._Davis"><strong>Terry A. Davis</strong> <code>en.wikipedia.org</code></a> - <a href="https://news.ycombinator.com/item?id=51102346">64 comments 177 points</a></li>
+<li><a href="https://johncodes.com/archive/2026/12-29-im-angry/"><strong>The great de-skilling of tech workers</strong> <code>johncodes.com</code></a> - <a href="https://news.ycombinator.com/item?id=51107861">194 comments 175 points</a></li>
+<li><a href="https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/"><strong>AI is making everything sound the same</strong> <code>thereader.mitpress.mit.edu</code></a> - <a href="https://news.ycombinator.com/item?id=51099528">81 comments 155 points</a></li>
+<li><a href="https://codeberg.org/ezemtsov/ewm"><strong>EWM – Emacs Wayland Manager</strong> <code>codeberg.org</code></a> - <a href="https://news.ycombinator.com/item?id=51099258">16 comments 155 points</a></li>
+<li><a href="http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html"><strong>ChatGPT is not your friend</strong> <code>schwitzsplinters.blogspot.com</code></a> - <a href="https://news.ycombinator.com/item?id=51112813">169 comments 153 points</a></li>
+<li><a href="https://pentester.ca/blog/troomi"><strong>Troomi: “Military-grade security” for kids, zero-grade security in practice</strong> <code>pentester.ca</code></a> - <a href="https://news.ycombinator.com/item?id=51108351">51 comments 152 points</a></li>
+<li><a href="https://redirect.github.com/kpdyer/dualcoll"><strong>The First Collisions for MD5 + SHA-1 and MD5 + SHA-0</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=51107070">20 comments 149 points</a></li>
+</ol>
+<p>05:50:37 GMT+0000 (Coordinated Universal Time)</p>
+]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[Hacker News Daily Top 30 @2026-12-29]]></title>
             <link>https://github.com/meixger/hackernews-daily/issues/1569</link>
@@ -1165,46 +1205,6 @@
 <li><a href="https://scottaaronson.blog/?p=10405"><strong>Quantum Quasi-polynomial algorithms for lattice problems</strong> <code>scottaaronson.blog</code></a> - <a href="https://news.ycombinator.com/item?id=50704958">2 comments 140 points</a></li>
 </ol>
 <p>05:50:34 GMT+0000 (Coordinated Universal Time)</p>
-]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[Hacker News Daily Top 30 @2026-11-30]]></title>
-            <link>https://github.com/meixger/hackernews-daily/issues/1540</link>
-            <guid isPermaLink="false">1540</guid>
-            <pubDate>Mon, 30 Nov 2026 05:50:33 GMT</pubDate>
-            <content:encoded><![CDATA[<ol>
-<li><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"><strong>Why I can&#39;t sell you a €1 email inbox</strong> <code>www.jannis.io</code></a> - <a href="https://news.ycombinator.com/item?id=50690685">333 comments 742 points</a></li>
-<li><a href="https://redirect.github.com/google-antigravity/antigravity-cli/issues/1890"><strong>Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50686688">302 comments 622 points</a></li>
-<li><a href="https://twitter.com/complex_maths/status/2126864616538165581"><strong>Google account banned due to Gemini usage?</strong> <code>twitter.com</code></a> - <a href="https://news.ycombinator.com/item?id=50687973">365 comments 568 points</a></li>
-<li><a href="https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail"><strong>&#39;Enormous fear&#39;: Scientist shares arrest by ICE despite pristine paper trail</strong> <code>www.science.org</code></a> - <a href="https://news.ycombinator.com/item?id=50686093">431 comments 443 points</a></li>
-<li><a href="https://bannedfromgoogle.com/"><strong>Banned from Google?</strong> <code>bannedfromgoogle.com</code></a> - <a href="https://news.ycombinator.com/item?id=50693315">194 comments 422 points</a></li>
-<li><a href="https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"><strong>Your family should have a shared two-factor authentication code</strong> <code>shkspr.mobi</code></a> - <a href="https://news.ycombinator.com/item?id=50687538">129 comments 367 points</a></li>
-<li><a href="https://twitter.com/AndrewCurran_/status/2127127873802911864"><strong>Anthropic has made a major breakthrough in theoretical cryptanalysis</strong> <code>twitter.com</code></a> - <a href="https://news.ycombinator.com/item?id=50691466">308 comments 361 points</a></li>
-<li><a href="https://bencane.com/posts/2026-11-25-failover-often/"><strong>If you want failover to work well, use it often</strong> <code>bencane.com</code></a> - <a href="https://news.ycombinator.com/item?id=50689816">85 comments 356 points</a></li>
-<li><a href="https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/"><strong>Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege</strong> <code>torrentfreak.com</code></a> - <a href="https://news.ycombinator.com/item?id=50689389">87 comments 326 points</a></li>
-<li><a href="https://redirect.github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3"><strong>MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50692564">184 comments 287 points</a></li>
-<li><a href="https://ailately.com/articles/chip-smuggling-route-to-china"><strong>Four federal cases trace $974M in Nvidia chips and servers to China</strong> <code>ailately.com</code></a> - <a href="https://news.ycombinator.com/item?id=50690625">117 comments 279 points</a></li>
-<li><a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"><strong>Claude and I found a dwarf planet candidate</strong> <code>www.joshuawolk.com</code></a> - <a href="https://news.ycombinator.com/item?id=50693649">107 comments 249 points</a></li>
-<li><a href="https://arxiv.org/abs/2609.37693"><strong>FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have</strong> <code>arxiv.org</code></a> - <a href="https://news.ycombinator.com/item?id=50685643">59 comments 238 points</a></li>
-<li><a href="https://www.expressvpn.com/research/2billion-credentials-exposed"><strong>Nearly 2B credentials exposed in a publicly accessible database</strong> <code>www.expressvpn.com</code></a> - <a href="https://news.ycombinator.com/item?id=50690043">106 comments 223 points</a></li>
-<li><a href="https://redirect.github.com/abedegno/borland-reborn"><strong>Borland&#39;s DOS compilers, rebuilt from their own binaries</strong> <code>github.com</code></a> - <a href="https://news.ycombinator.com/item?id=50687448">81 comments 219 points</a></li>
-<li><a href="https://arxiv.org/abs/2611.27425"><strong>TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</strong> <code>arxiv.org</code></a> - <a href="https://news.ycombinator.com/item?id=50689903">70 comments 213 points</a></li>
-<li><a href="http://telecom.csail.mit.edu/judy-sammel.html"><strong>Get a Cable Modem Go to Jail (1999)</strong> <code>telecom.csail.mit.edu</code></a> - <a href="https://news.ycombinator.com/item?id=50686078">92 comments 205 points</a></li>
-<li><a href="https://radar.cloudflare.com/post-quantum"><strong>Post-quantum encryption adoption</strong> <code>radar.cloudflare.com</code></a> - <a href="https://news.ycombinator.com/item?id=50693569">80 comments 180 points</a></li>
-<li><a href="https://ifuckinghatesnaps.com/"><strong>I Fucking Hate Snaps</strong> <code>ifuckinghatesnaps.com</code></a> - <a href="https://news.ycombinator.com/item?id=50691994">144 comments 176 points</a></li>
-<li><a href="https://idw-online.de/en/news881452"><strong>Microplastics in household dust</strong> <code>idw-online.de</code></a> - <a href="https://news.ycombinator.com/item?id=50690267">176 comments 170 points</a></li>
-<li><a href="https://dynomight.net/thanks-6/"><strong>Underrated reasons to be thankful VI</strong> <code>dynomight.net</code></a> - <a href="https://news.ycombinator.com/item?id=50690404">51 comments 165 points</a></li>
-<li><a href="https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops"><strong>ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants</strong> <code>futurism.com</code></a> - <a href="https://news.ycombinator.com/item?id=50692780">104 comments 134 points</a></li>
-<li><a href="https://economy.fogpier.com/"><strong>How the US Economy Works – an interactive map</strong> <code>economy.fogpier.com</code></a> - <a href="https://news.ycombinator.com/item?id=50691676">51 comments 127 points</a></li>
-<li><a href="https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"><strong>Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4</strong> <code>videocardz.com</code></a> - <a href="https://news.ycombinator.com/item?id=50694304">60 comments 124 points</a></li>
-<li><a href="https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious"><strong>Are atmospheric CO2 levels lowering our intelligence and making us anxious?</strong> <code>www.researchgate.net</code></a> - <a href="https://news.ycombinator.com/item?id=50693326">79 comments 119 points</a></li>
-<li><a href="https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias"><strong>Perplexity and Cloudflare decision models carry China bias</strong> <code>www.hirundo.io</code></a> - <a href="https://news.ycombinator.com/item?id=50688934">95 comments 108 points</a></li>
-<li><a href="https://danilafe.com/blog/verifiable_language/"><strong>So you want to build a mainstream formally verifiable language</strong> <code>danilafe.com</code></a> - <a href="https://news.ycombinator.com/item?id=50687017">72 comments 105 points</a></li>
-<li><a href="https://kudmitry.com/articles/self-hosted-software-development-factory/"><strong>Self-hosted software development factory</strong> <code>kudmitry.com</code></a> - <a href="https://news.ycombinator.com/item?id=50693617">42 comments 97 points</a></li>
-<li><a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"><strong>Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]</strong> <code>www.johngustafson.net</code></a> - <a href="https://news.ycombinator.com/item?id=50685334">33 comments 97 points</a></li>
-<li><a href="https://pequalnp.com/pnp"><strong>Crowdsourcing AI Agents to Solve P Equals NP</strong> <code>pequalnp.com</code></a> - <a href="https://news.ycombinator.com/item?id=50687817">87 comments 93 points</a></li>
-</ol>
-<p>05:50:31 GMT+0000 (Coordinated Universal Time)</p>
 ]]></content:encoded>
         </item>
     </channel>
